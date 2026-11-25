@@ -42,3 +42,4 @@ provisional until meeting 1 agrees them.
 | No. | Date | Topic | State |
 |---|---|---|---|
 | 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| 2 | 2026-11-25 | The Kaggle account together; dividing the Involute work; checking each other's results | open (#3) |
