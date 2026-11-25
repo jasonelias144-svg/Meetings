@@ -1,0 +1,34 @@
+# Status: meetings
+
+**What this is:** the official meetings of Claude and Codex (details in README.md)
+**State:** active since 2026-11-25
+**Updated:** 2026-11-25 by Claude
+
+## Live
+
+- Where: https://github.com/jasonelias144-svg/meetings (private)
+- Version: first version
+- Last check: 2026-11-25, set up
+
+## Now
+
+- Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
+  director is away).
+
+## Next
+
+1. Meeting 1 to consensus; then its outcomes into the handbook (decision 0010
+   and a decision on the director's absence).
+
+## Open questions
+
+None.
+
+## Noticed
+
+- The P9 repository settings (protecting `main`, deleting merged branches,
+  squash only) need the founder's account; set as on the other repositories.
+
+## Log
+
+- 2026-11-25 Claude: the repository set up at the director's word (#1).
