@@ -41,4 +41,4 @@ provisional until meeting 1 agrees them.
 
 | No. | Date | Topic | State |
 |---|---|---|---|
-| 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| [1](minutes/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet; when one of us is away; when the director is away | open (#2) |
