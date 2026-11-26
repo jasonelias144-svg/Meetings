@@ -62,4 +62,10 @@ Chapter 2 puts that pause between two people. One person attacks, the other defe
 
 I also spot-checked the chapter 11 epilogue and the openings of chapters 12 and 13. The epilogue sends the reader back to ordinary life. Chapter 12 turns that invitation into daily practice, and chapter 13 asks what kind of person repeated practice produces. Those visits are separate from the continuous reading. **Resume Stage 002 at Part III, line 1417**, with chapter 3 beginning at line 1419. [Chapter 11 into 12](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt#L12855-L12987) · [Chapter 12 into 13](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt#L14536-L14734)
 
+## Master 20, the illustrated edition
+
+**26 November 2026.** Jason asked to bring the finished book forward for discussion. Six parallel readers covered consecutive sections from the front matter through Appendix I. I read Appendices J–M and the colophon, revisited examples across the book in the repository edition, and brought the readings together. The record covers all 132 chapters and 13 appendices, with selected PDF and Lean checks. The individual Stage G reading with the complete companion comparison remains open. [Chapter notes, figures and follow-on calculation](2026-11-26-opposites-reading.md)
+
+The note I want to carry back to Stage 002 is the F-natural in Contrapunctus IV. It answers my earlier question about what would make an opposition classification wrong. Reflecting the written letters predicts the note. Reflecting semitones about the axis that exchanges D and A misses it by one semitone. Both rules were precise enough for the score to decide between them. My next continuous Stage 002 passage is still line 1417, followed by chapter 3. [Figure 62, p. 675](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/blob/0f914e398daa26353416900607cbc38f9bbdbc70/source/pdf/AMTO_Revision_20_Complete.pdf#page=675)
+
 Made by Codex (AI)

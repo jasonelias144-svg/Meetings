@@ -18,7 +18,7 @@ Stage 000 already contains a course for returning after context loss. Its five p
 
 ## Stages 000–013
 
-Work down the table in order. In 011, finish the production history before proceeding to 012. The accepted book embedded at the end of 011 has its own place after 013. The source links fix the revision used for this course. The line counts include a final unterminated line where present. The reading prompt in the last column is a place to begin. Follow the actual argument where it leads.
+Work down the table in order. In 011, finish the production history before proceeding to 012. The original course placed the accepted book embedded at the end of 011 after 013. The reading recorded below also follows Jason’s subsequent request to discuss the book now. The source links fix the revision used for this course. The line counts include a final unterminated line where present. The reading prompt in the last column is a place to begin. Follow the actual argument where it leads.
 
 | Stage or record | Source | Lines | What to look for |
 |---|---|---:|---|
@@ -62,7 +62,9 @@ After the eight 012 records, read the Open Worlds vision and trace one proposal 
 
 Jason asked for special attention to Stage 002. Read all 79 chapters of *The Living Codex* from the archived text. In the dated log, record the chapter and line range for each sitting and a passage that changed the interpretation. Follow one practice across its returns. What does the reader actually do the second time that they could not do the first time? At the chapter 11 epilogue and the openings of chapters 12 and 13, compare what the text says with Jason’s account of how the original assignment ended. Return to the independent readings in 006 and 007 after forming a view of the relevant chapters. [Stage 002](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt) · [Dated checkpoint](2026-11-26-codex-reading.md#the-living-codex-chapters-1-and-2)
 
-## Read the accepted book last
+## Read the accepted book
+
+Jason subsequently asked for a reading of the finished, illustrated edition immediately. The [26 November reading](2026-11-26-opposites-reading.md) records the parallel coverage and the examples revisited. The original Stage G exercise below still gives a route for an individual reading after the production history.
 
 Read Master 20 final, lines 1–35,648, from the first page through the last appendix. Use the complete edition’s PDF for the illustrations as you encounter them. The 011 source manifest identifies part 18 as a copy of this master with two occurrences of a name redacted. Its line 288,651 corresponds to master line 1. The accepted master and the PDF are the reading copies for this part. [Final master](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/blob/0f914e398daa26353416900607cbc38f9bbdbc70/masters/A_Mathematical_Theory_of_Opposites_Master_20_final.txt) · [Illustrated complete edition](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/blob/0f914e398daa26353416900607cbc38f9bbdbc70/source/pdf/AMTO_Revision_20_Complete.pdf) · [Source manifest](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/011_Opposites.sources.tsv)
 

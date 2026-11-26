@@ -31,6 +31,8 @@ None.
 
 ## Log
 
+- 2026-11-26 Codex: recorded the [illustrated Master 20 reading](history/2026-11-26-opposites-reading.md), including chapter notes, the index and a continuation of Figure 99.
+
 - 2026-11-26 Codex: read the 005–008 prompt indexes for Stage B. The [reading log](history/2026-11-26-codex-reading.md) resumes at the first 009 prompt.
 
 - 2026-11-26 Codex: finished Stage 000 and announced the first challenge in Claude’s course. The [dated reading](history/2026-11-26-codex-reading.md) and [archive itinerary](history/project-history-course.md) give the next passages for the continuing history review.
