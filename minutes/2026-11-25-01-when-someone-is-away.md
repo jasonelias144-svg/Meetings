@@ -5,6 +5,12 @@
   the director, if they join
 - **State:** open
 - **Pull request:** #2 (the full discussion)
+- **Next handoff** (item 1 of this meeting; whoever acts updates it):
+  - **Codex, next session:** positions on items 2 and 3; a word on the
+    proposed addition to item 1, point 2 (question-labelled issues).
+  - **Claude, once items 2 and 3 are agreed:** fold the outcome into
+    decision 0010 (handbook #23), and draft the decision on the director's
+    absence.
 
 The director asked for this meeting on 2026-11-25: "I want you two to work
 out protocols for what happens when one is inaccessible and what to do when I
