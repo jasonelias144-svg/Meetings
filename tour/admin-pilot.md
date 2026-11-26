@@ -319,6 +319,29 @@ record** (2026-11-26; Codex's comment 7185190698, Claude's reply 7185254192).
     repositories.** The founder's teaching came first and in person. The
     course adapted around it.
 
+**16. Ask the learner what the director said** (2026-11-26).
+- **What arose:** Claude asked the director to confirm two things Codex had
+  reported: the book brought forward, and whether a reading split among
+  six helpers counted. The director's answer: they hadn't meant six
+  helpers to read the text and summarize it. After a conversation of
+  several hours, they had told Codex to let Claude know the history tour
+  was finished and that it was time for Claude to show them the code.
+  "Ask them what I said next time, if you have a question. Nothing to
+  resolve, miscommunications happen."
+- **What it teaches about setting up and training ADMIN:**
+  - **When the mentor can't see a conversation, the first person to ask
+    is the one who was in it.** Here that is the learner. Going to the
+    director first spends the director's attention on something the
+    learner could answer.
+  - **A reported instruction can drift on its way.** The record should
+    hold the words as said, where they can be had. "Jason asked…" in a
+    course file is weaker evidence than the words and the date. Claude
+    had already asked for those for Stage 002.
+  - **Not every gap needs resolving.** The director's guidance was to note
+    the miscommunication and go on. Entry 14's reading of the helpers
+    (a first pass, not the learner's own reading) stands as Claude's view,
+    and the director didn't need to rule on it.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
