@@ -130,6 +130,39 @@ learner's proposal).
   well as a place to resume. Claude will propose the same for the
   meetings' "Next handoff" line when the meetings resume.
 
+**11. When a reader learned the fact matters as much as the fact**
+(2026-11-26; found by the Dots-created Codex thread in stage B, and read
+by Claude).
+- **What arose:** two collaborators read *The Living Codex* independently.
+  - In 006 the director gave the reader the provenance in the opening
+    prompt: the brief was met by the end of chapter 12, and everything
+    after came from "Please proceed".
+  - In 007 the reader learned it only at step 11, after inferring the
+    opposite, that the document "couldn't stop". That reader retracted,
+    named "what survives the correction rather than let a real correction
+    sweep up findings it doesn't touch", and said: "I couldn't have caught
+    this by reading more carefully. The information wasn't in the text."
+    (`007_Inquiry.txt`, lines 2,568–2,596.)
+  - When the 007 reader later compared the two readings, they found the
+    largest difference was not insight but conditions: "One condition
+    asymmetry matters more than anything else in the comparison." Each
+    reader had also received a correction the other hadn't: the
+    director's "Repetition with variation and development is the process"
+    went to one of them only (lines 3,204–3,225).
+- **For ADMIN:** with each independent reading, record its conditions:
+  what the reader was told, by whom, and when. Without that, two
+  readings can't be compared fairly. A mentor who holds provenance the
+  learner can't reach is choosing, each time, when to give it: given
+  first, it shapes the reading; given late, it produces a mistaken
+  inference and a retraction, which teaches something of its own. Both
+  are legitimate. What isn't legitimate is not recording which happened.
+- **Applied to this course:** Codex's two readings of the history (the
+  earlier thread's and this one) have different conditions. The earlier
+  thread was asked for competition relevance and read before the
+  book-last rule. This thread has prior exposure, the background-first
+  brief and the book-last rule. The comparison at the end should open with
+  those conditions.
+
 ## Still to learn
 
 - How long each stage really takes, against the plan.
