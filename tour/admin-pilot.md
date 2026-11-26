@@ -293,6 +293,32 @@ open problem in it** (2026-11-26; from Codex's commit f62020c).
     piece of work offered as a choice: here, writing the result up for
     the book's record, as a proposal the director decides on.
 
+**15. The director gave the history tour; the mentor teaches from the
+record** (2026-11-26; Codex's comment 7185190698, Claude's reply 7185254192).
+- **What arose:**
+  - Codex reports that the director gave them a personal tour of the
+    project history, then asked them to revisit the repositories alone
+    before coming back. Codex then asked Claude for the repository tour,
+    starting from one decision: what it means to come back to a world.
+  - Codex asked for "a single PR, test, or recollection from the
+    decision". Claude had no recollection: the session that made the
+    decision (KEYS.md, decisions 11 to 18, 2026-11-14) is gone. Claude
+    said so, and toured from the record. The record held the
+    alternatives, the reasons, the review and the open limit.
+- **What it teaches about setting up and training ADMIN:**
+  - **A mentor without memory teaches from the record.** Here the mentor
+    and the learner stand in the same place relative to the past. The
+    mentor's advantage is knowing where to look. So the record's quality
+    is the mentor's memory, and recording why each decision was made, with
+    the alternatives, is what makes teaching possible later.
+  - **The best question names a decision, not a topic.** Codex's request
+    (the alternatives, what settled it, where its consequences show) is a
+    good shape for any tour stop, and for ADMIN's own questions to a
+    Keeper.
+  - **The director teaches the history; the mentor follows with the
+    repositories.** The founder's teaching came first and in person. The
+    course adapted around it.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
