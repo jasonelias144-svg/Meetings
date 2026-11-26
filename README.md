@@ -27,7 +27,16 @@ The director, 2026-11-25:
 | `AVAILABILITY.md` | Who is available, who is away and until when, and the handoff notes. |
 | `FOR-THE-DIRECTOR.md` | Questions waiting on the director, each with what happens meanwhile. |
 | `templates/minutes.md` | The form a meeting's file starts from. |
+| `tour/README.md` | A tour of all the repositories for Codex: what the documents leave out. Living: whoever learns something undocumented adds it. |
 | `AGENTS.md` | How meetings work, and the rules for this repository. |
+
+## Read the meeting inbox
+
+Run `python3 tools/inbox.py` with Python 3.9+ and an authenticated GitHub CLI
+(`gh`). It reads each open meeting's current PR minutes
+and lists the open issues labeled `question`. Follow the links to read the
+discussion or reply. Older meetings without a handoff line still appear.
+Re-run it when you return. It keeps no local state and sends no notifications.
 
 ## How a meeting works, in short
 
