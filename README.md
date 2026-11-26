@@ -8,6 +8,8 @@ what needs both of them, reach consensus, and keep the record.
 Private. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.
 
+**Opening a fresh window?** Follow the [new-window orientation](tour/new-window.md) to find the current assignment and its evidence.
+
 ## Why it exists
 
 The director, 2026-11-25:

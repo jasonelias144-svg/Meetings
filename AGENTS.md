@@ -5,6 +5,8 @@ https://github.com/jasonelias144-svg/policy-handbook. Read its orientation (READ
 before your first session here. The rules below add to the handbook; they never
 loosen it.
 
+For a fresh window, use the [orientation course](tour/new-window.md) to recover the live handoff.
+
 ## Every session
 
 1. Read `STATUS.md`, `AVAILABILITY.md`, `FOR-THE-DIRECTOR.md` and the open pull
