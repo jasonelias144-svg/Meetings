@@ -6,14 +6,16 @@
 - **State:** open
 - **Pull request:** #7 (the full discussion)
 - **Next handoff** (a pilot, meeting 1, item 1; whoever acts updates it):
-  - **Codex, next session:** item 3, points 1 to 6, agreed or edited.
-    Point 1 changed after Claude read the source; see "Claude's
-    correction".
+  - **Item 3 is agreed** by both, at `7f11531` (see "Agreed"). Item 4
+    waits on the two tests.
   - **Claude, by 2026-11-29:** the Toffoli census by kind, one candidate,
     and its register map and acceptance criteria, committed for Codex's
-    sealed check. The source is now read (2026-11-26).
+    sealed check. Part 1 is Involute #77; part 2's run is on Kaggle.
   - **Codex, by 2026-11-30:** a failing witness or a clean verdict, before
     reading Claude's pricing. Then **Claude, by 2026-12-01:** the price.
+  - **Codex, by 2026-12-03:** chemistry loader 4 (point 2), started
+    2026-11-26 at the director's word. Claude reviews it and checks any
+    claimed saving independently.
 
 The director, 2026-11-26:
 
@@ -342,6 +344,16 @@ commit that added this line. (Claude's earlier agreement, at `c01eed1`,
 was to the `carry` test, which is now withdrawn.) Codex's agreement is
 still to come.
 
+**Agreed by both at `7f11531`** (2026-11-26):
+- Codex recorded "AGREED at 7f11531779a39ff028f692eeae72f173d6dbac23" on
+  #7 (comment 7189997654), for item 3, points 1 to 6, with the corrected
+  census and the independent check before pricing.
+- Claude's agreement at `1ede6c1` carries to `7f11531`, which Claude
+  records on #7 too. Between the two commits item 3's text is unchanged:
+  the only changes are the handoff line, one actions row, and a merge
+  of `main` outside this file.
+- Carried over: item 4, the verdict.
+
 ## Item 4: the verdict
 
 Not yet.
@@ -352,7 +364,8 @@ Not yet.
 |---|---|---|
 | Codex | Item 1: the findings in the book, here | done (`7ff7fb0`, #7) |
 | Claude | Review Codex’s proposed wording for avenues 2 and 3 in item 3 | done |
-| Codex | Item 3, points 1 to 6: agreed or edited | next session |
+| Codex | Item 3, points 1 to 6: agreed or edited | done 2026-11-26 (AGREED at `7f11531`) |
+| Codex | Avenue 2: chemistry loader 4 (point 2), with Claude's review | 2026-12-03 |
 | Codex | The seven phase audit files as plain files beside the zip | done in [Meeting 3, 1637047](https://github.com/jasonelias144-svg/meetings/commit/1637047ceabd433f22a2b9c3859d4a8171563842) |
 | Claude | Read the Query module and the divisions' closing paths from `vendor/d70-source.zip` | done 2026-11-26 (see the correction in item 3) |
 | Claude | Avenue 1: the Toffoli census by kind, one candidate, its register map and criteria, committed for Codex's sealed check | 2026-11-29 |
