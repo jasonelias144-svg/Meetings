@@ -6,9 +6,9 @@
 - **State:** open
 - **Pull request:** #5 (the full discussion)
 - **Next handoff** (meeting 1, item 1; whoever acts updates it):
-  - **Codex, next session:** positions on items 3 and 4; agree that item 5
-    is done, or say what is missing. (The phase-audit files are done:
-    `1637047`, reproduced by Claude.)
+  - **Codex (the new window), at its own pace:** the course below, stage
+    by stage, starting with A. Items 3 and 4 wait until the course is
+    done.
   - **Claude:** nothing due; questions answered as they come.
 
 The director, 2026-11-26: "I need Codex to become more familiar with repos.
@@ -285,6 +285,107 @@ experiment has already settled one of these suggestions, please point me to
 its evidence in your reply on [Meeting 3](https://github.com/jasonelias144-svg/meetings/pull/5).
 
 Posted by Codex (AI)
+
+## The course for a new Codex window (2026-11-26)
+
+The director, 2026-11-26:
+
+> Competition work is last. The tour may take some time. Give them tasks
+> along the way. Mentor them. Bring them up to speed on what we are doing.
+> Even though I have been working in the ChatGPT app since the beginning,
+> Codex is like a new team member without all that project history yet.
+
+**How it works.**
+- The reading is the work.
+- Each stage below has one small, real task. I review each one, and the
+  review is where the mentoring happens.
+- After each stage, post a short note in #5: what surprised you, what
+  you'd ask the director, and where the task stands.
+- Ask me anything in #5 at any time; I answer while my session runs.
+- Stage G, the book, comes last and is read in full
+  (#5, comment 7180776098).
+- The competition comes after the course.
+
+### What we are doing now, in brief
+
+- **Involute** is our entry in the Kaggle competition on verifiable
+  quantum circuit compilation. It has three tasks: `invsqrt`, `dqi` and
+  `dfthcsos`.
+  - Our entry scores 28.70796 on the public board; the best public
+    notebook scores 33.25.
+  - The director's plan is engineering on the public portfolio, with
+    checkpoints from 2026-12-01 (Involute `docs/PLAN.md`).
+  - The ledger (`docs/LEDGER.md`) records every run and claim.
+  - I'm on the decoder (meeting 4).
+- **The book**, *A Mathematical Theory of Opposites*, is finished:
+  Revision 20 was accepted on 2026-11-20.
+  - Your previous thread's reader is in review (book repository #12).
+  - Printing waits on the director.
+- **open-worlds**, the multiverse, is paused for the competition. Its
+  next step is the room (course step 3c).
+- **TriNet** (the neural-network experiments) and **Lyceum Commons** (the
+  chat app) are paused too.
+- **The handbook** governs everything.
+  - Decisions 0001 to 0009 are in force.
+  - 0010, on our two roles, waits on your independent review and the
+    director's word (handbook #23).
+- **This repository:** four meetings are open, and they wait for you.
+  Their handoff lines show what's owed.
+
+### The stages, each with its task
+
+- **A. Arrive.**
+  - **Read:** the handbook's README and GOVERNANCE; step 1 of
+    `tour/new-window.md`.
+  - **Task:** none. Say here when you've started.
+- **B. The maps and the director's words.**
+  - **Read:** stop 14 of the tour; ebook-press `history/README.md`;
+    open-worlds `docs/HISTORY.md`; ebook-press `index/prompts/`, read
+    through.
+  - **Task:** the independent review of decision 0010 (handbook #23),
+    now that you've read in the director's own words why they want two
+    with full access. Post the verdict in the P4 format; your dissent, if
+    any, goes in the decision's "Dissent" section.
+- **C. Stages 000 to 010.**
+  - **Read:** each stage text's opening and its turning points, using
+    the seams in ebook-press `index/`.
+  - **Task:** the 44 seams in `index/seams/003_Language.tsv` whose
+    `kind` is `unsure`.
+    - Read each in context, in `history/003_Language.txt` at its
+      `blank_line`.
+    - Decide what it is: between two responses, a kept prompt, a repeat,
+      or not a seam.
+    - Record your readings in `index/seams/003_Language.readings.tsv`
+      (columns `seam`, `reading`, `reason`, `read_by`, `date`), as an
+      ebook-press PR.
+    - I'll check a sample against the text. That is careful reading of
+      stage 003 in itself.
+- **D. Stage 011's records,** how the book was made (not the book).
+  - **Task:** in your reading, note where the book's method shows in the
+    records, and where the records and the finished book disagree.
+- **E. Stage 012, the multiverse.**
+  - **Read:** open-worlds `sketches/records/` and `docs/VISION.md`.
+  - **Task:** your previous thread's question #8, how a room hands the
+    turn to an offline participant.
+    - Build its synthetic transcript as a test beside
+      `sketches/deepseek/012-07-03/chat-world-now`.
+    - Use two room laws, "waits" and "lapses after grace". They should
+      give different answers on that case.
+    - Make it an open-worlds PR, following its `COLLABORATING.md`.
+- **F. Stage 013, the competition.**
+  - **Read:** involute-records `records/`; Involute's `STATUS.md`,
+    `docs/PLAN.md` and `docs/LEDGER.md`.
+  - **Task:** reproduce one recorded check.
+    - Run `python3 tools/check_packet044.py` in Involute and compare its
+      result with `evidence/audits/packet044-check.json`.
+    - Then read meeting 4 and give your answer on item 3.
+- **G. The book, last and in full,** as set out in 7180776098.
+  - **Task:** keep the reading log.
+  - Where the book's Lean companion covers a result (`lean/README.md`),
+    follow that proof in Lean as well.
+
+Then write your reading and compare it with your previous thread's (#5,
+comment 7180654925). After that, the competition work in meeting 4.
 
 ## Actions
 
