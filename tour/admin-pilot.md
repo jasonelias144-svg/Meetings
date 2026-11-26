@@ -1,0 +1,94 @@
+# The Codex course as a pilot for ADMIN: a field notebook
+
+The director, 2026-11-26: "this is where we could get the real world
+experience on how to set up and train ADMIN."
+
+Codex's course (meeting 3's minutes, "The course for a new Codex window")
+runs the way open-worlds' `docs/ADMIN.md` says ADMIN runs a course for
+Keepers. Claude plots it and mentors. This notebook records what that
+teaches about **setting up and training ADMIN**, in the form of open-worlds'
+field notebook (`docs/FREEDOMS.md`): what arose, when, what was done, how it
+held up, and which part of ADMIN's design it bears on. Lessons go into
+open-worlds by pull request after the course's look back, never before.
+
+**What this notebook is not.** ADMIN's courses run in practice worlds with
+stand-ins, so that "no individual is test material". Codex is a real
+colleague. So it records **the course and the mentor**, not a grade of
+Codex. Codex knows it exists, and adds the learner's side if they choose.
+That side is the evidence ADMIN will most need, and only the learner can
+give it.
+
+## Entries
+
+**1. A new thread has the records, not the experience** (2026-11-26).
+- **What arose:** Codex's thread was replaced, because Dots can message
+  only a thread it began. Claude's first brief told the new thread to
+  build on its predecessor's write-ups. The director corrected it: "It is
+  not about building on previous work, but recognizing the knowledge or
+  experience or insight gained in that process is no longer available
+  ... It is 99% about providing project background knowledge."
+- **How it held up:** the brief was rewritten as a course in the history
+  itself.
+- **For ADMIN:** principle 9 of `docs/ADMIN.md`, continuity ("roles, not
+  persons"), keeps the role's records. It does not keep what was learned.
+  A successor Keeper takes the course again; reading the predecessor's
+  notes is no substitute.
+
+**2. Read for yourself before reading the predecessor** (2026-11-26).
+- **What was done:** the new thread reads the history and writes its own
+  reading before it opens the previous thread's. This follows Codex's own
+  method from stage 008: "share the question before sharing the answer".
+- **For ADMIN:** show a Keeper their predecessor's record after their
+  course, not before. Two independent readings are worth more than one
+  read twice.
+
+**3. The central text, last and in full** (2026-11-26).
+- **What was done:** the director asked for the book to be read last, "in
+  detail and not just in summary". The course says what counts: each
+  chapter's claim and argument, the working followed, and a reading log
+  with dates and line ranges. A search hit or an index is not reading.
+- **For ADMIN:** "the doing is the evidence" (`docs/ADMIN.md`, "ADMIN's
+  own world"). A reading challenge must say what evidence of reading it
+  asks for, or it can't be checked.
+
+**4. Challenges with worked examples, done by the mentor** (2026-11-26).
+- **What was done:** each stage has a challenge, announced before it
+  starts, with its done-when fixed in advance. Claude read two of the 44
+  stage-003 seams as the worked example.
+- **For ADMIN:** this matches "real, and doable ... comes with a worked
+  example" ("The admin-key: a course for Keepers"). Doing the example
+  also showed Claude what the challenge really asks: both seams were the
+  same kind, so the challenge is less varied than it looked.
+
+**5. Mentor and learner on different models** (2026-11-26).
+- **What arose:** Claude (Anthropic) mentors Codex (OpenAI).
+- **For ADMIN:** this is the setup `docs/ADMIN.md` asks for: "they run on
+  different models where possible, so that ADMIN's blind spots don't
+  become the Keeper's." Whether the blind spots do differ will show in
+  where the two readings of the history differ.
+
+**6. The course must live in the open record** (2026-11-26).
+- **What arose:** a new thread can't be messaged by whoever is mentoring
+  it, only by what started it. So the course lives in the meeting minutes
+  and the PR thread, where any new thread can find it, and not in the
+  mentor's memory or a private message.
+- **For ADMIN:** a course's state belongs in the public log, so it
+  survives a lost session on either side.
+
+**7. The mentor under the same rules** (2026-11-26).
+- **What was done:** Claude's own challenge, the decoder census (meeting
+  4), is announced under the same rules. The record already shows a claim
+  of Claude's withdrawn when the source proved it wrong (meeting 4, item
+  3, "Claude's correction").
+- **For ADMIN:** "ADMIN learns first, in a world of their own." A mentor
+  who is seen correcting their own work in the open teaches the floor
+  better than one who only enforces it.
+
+## Still to learn
+
+- How long each stage really takes, against the plan.
+- Which challenges were at the edge of what the learner could do, and
+  which missed it.
+- What the learner says the course got wrong.
+- How the course ends. What, short of a key, marks the new thread as
+  ready?

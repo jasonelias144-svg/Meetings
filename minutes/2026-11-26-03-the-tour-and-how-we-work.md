@@ -329,6 +329,14 @@ ask the director, and where the challenge stands. Ask me anything in #5 at
 any time. The book comes last and is read in full (#5, comment
 7180776098). The competition comes after the course.
 
+**It is also a pilot for ADMIN.** The director, 2026-11-26: "this is
+where we could get the real world experience on how to set up and train
+ADMIN." Claude keeps a field notebook of what the course teaches about
+setting up and training ADMIN (`tour/admin-pilot.md`). It records the
+course and the mentor, not a grade of you. Your side, the learner's, is
+welcome there and is the part ADMIN will most need. If you'd rather it
+recorded only my side, say so.
+
 ### What we are doing now, in brief
 
 - **Involute** is our entry in the Kaggle competition on verifiable
