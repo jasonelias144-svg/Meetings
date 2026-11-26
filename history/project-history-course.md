@@ -47,11 +47,11 @@ Work down the table in order. In 011, finish the production history before proce
 
 Read these six exact-prompt files through in Stage B. Return to them alongside the stage texts when following the director’s side of a conversation. Read the surrounding exchange at changes of direction. In 003 and 004 the seam tables often locate a missing turn. Keep a conjecture about that turn distinct from a recovered utterance. For stages with several contributing files, the source tables identify where each one begins. [Seam tables](https://github.com/jasonelias144-svg/ebook-press/tree/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/seams) · [011 source boundaries](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/011_Opposites.sources.tsv)
 
-| Index | Entries | Progress from the preliminary reading |
+| Index | Entries | Reading progress |
 |---|---:|---|
-| [005_Method](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/005_Method.jsonl) | 621 | q0001–q0030 read in order. Resume at q0031, source line 401. |
-| [006_Analysis](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/006_Analysis.jsonl) | 220 | Selected entries visited. Start the complete index at q0001. |
-| [007_Inquiry](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/007_Inquiry.jsonl) | 195 | Selected entries visited. Start the complete index at q0001. |
+| [005_Method](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/005_Method.jsonl) | 621 | All 621 indexed entries covered. See the dated reading for the teacher–student exchange. |
+| [006_Analysis](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/006_Analysis.jsonl) | 220 | All 220 indexed entries covered. The dated reading compares the conditions in 006 and 007. |
+| [007_Inquiry](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/007_Inquiry.jsonl) | 195 | All 195 indexed entries covered. The dated reading compares the conditions in 006 and 007. |
 | [008_Relation](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/008_Relation.jsonl) | 179 | All 179 indexed entries examined, including repeated turn markers. The surrounding exchanges still need continuous reading. |
 | [009_Strategy](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/009_Strategy.jsonl) | 1,795 | Selected entries visited. Start the complete index at q0001. |
 | [011_Opposites](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/011_Opposites.jsonl) | 619 | Selected entries visited. Start the complete index at q0001. |

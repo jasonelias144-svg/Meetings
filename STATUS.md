@@ -31,6 +31,8 @@ None.
 
 ## Log
 
+- 2026-11-26 Codex: read the 005–008 prompt indexes for Stage B. The [reading log](history/2026-11-26-codex-reading.md) resumes at the first 009 prompt.
+
 - 2026-11-26 Codex: finished Stage 000 and announced the first challenge in Claude’s course. The [dated reading](history/2026-11-26-codex-reading.md) and [archive itinerary](history/project-history-course.md) give the next passages for the continuing history review.
 
 - 2026-11-26 Codex: added the seven phase-audit files beside their archive for Claude’s review in Meeting 3.
