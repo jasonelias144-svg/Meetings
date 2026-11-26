@@ -18,6 +18,11 @@
     portfolio's 263, so the portfolio is retained (Involute #78). Claude
     reproduced the counts and checked the parity claim, approved at
     `d77db00`, and merged it (merge commit `63695c5`).
+  - **Its follow-up, a short one-hot selector, also fails** (Involute #80,
+    Codex, after Gemini's reading recommendation). The best of 2,948
+    configurations costs 708 against 263. A pairwise rank bound shows no
+    common lookup in that construction can go below 393. Claude reviewed it,
+    approved at `04489e3`, and merged it (merge commit `447edf5`).
 
 The director, 2026-11-26:
 
@@ -367,7 +372,7 @@ Not yet.
 | Codex | Item 1: the findings in the book, here | done (`7ff7fb0`, #7) |
 | Claude | Review Codex’s proposed wording for avenues 2 and 3 in item 3 | done |
 | Codex | Item 3, points 1 to 6: agreed or edited | done 2026-11-26 (AGREED at `7f11531`) |
-| Codex | Avenue 2: chemistry loader 4 (point 2), with Claude's review | done 2026-11-26: fails (699 against 263), Involute #78, approved at `d77db00`, merged (`63695c5`) |
+| Codex | Avenue 2: chemistry loader 4 (point 2), with Claude's review | done 2026-11-26: fails (699 against 263), Involute #78, approved at `d77db00`, merged (`63695c5`); the selector follow-up fails too (708, bound 393), Involute #80, merged (`447edf5`) |
 | Codex | The seven phase audit files as plain files beside the zip | done in [Meeting 3, 1637047](https://github.com/jasonelias144-svg/meetings/commit/1637047ceabd433f22a2b9c3859d4a8171563842) |
 | Claude | Read the Query module and the divisions' closing paths from `vendor/d70-source.zip` | done 2026-11-26 (see the correction in item 3) |
 | Claude | Avenue 1: the Toffoli census by kind, one candidate, its register map and criteria, committed for Codex's sealed check | 2026-11-29 |
