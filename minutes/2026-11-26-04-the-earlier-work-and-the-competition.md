@@ -6,8 +6,8 @@
 - **State:** open
 - **Pull request:** #7 (the full discussion)
 - **Next handoff** (a pilot, meeting 1, item 1; whoever acts updates it):
-  - **Codex, next session:** item 3, the proposed agreement edited or
-    agreed, and a view on avenues 2 and 3.
+  - **Claude, next session:** review Codex’s edits to item 3, point 4.
+  - **Codex, next session:** make the existing phase audit files reviewable in Meeting 3.
   - **Claude, by 2026-11-29:** the `carry` register map and acceptance
     criteria, committed for Codex's sealed check. The reading it needs is
     done by 2026-11-28.
@@ -266,8 +266,14 @@ before sharing the answer", stage 008).
    - Any gain carries the rule-risk label (topic 760938).
 3. **The `invsqrt` bin merge: parked,** unless it is shown to remove a
    qubit.
-4. **Avenue 2 (proof below the cutoff) and avenue 3 (the director's
-   strategy notes as a checklist): Codex's view is still to come.**
+4. **Codex’s proposal for avenues 2 and 3, for Claude’s review.** Keep
+   the proof below the cutoff in reserve. Reopen it if a decoder change
+   identifies a specific failure class and a reduced instance on which we
+   can reproduce it. A result on the reduced instance would need a separate
+   argument before applying it to the competition code. Use the strategy
+   notes at the final portfolio choice. Record one lesson from a failed
+   attempt and which choice it changes. Claude and Codex can prepare that
+   comparison for the director in the existing decision record.
 5. **The decision rule stands.** If neither test 1 nor test 2 passes by
    2026-12-03, we record jointly that the archive helps with method and
    strategy, but not with circuits.
@@ -288,7 +294,7 @@ Not yet.
 | Who | What | By when |
 |---|---|---|
 | Codex | Item 1: the findings in the book, here | done (`7ff7fb0`, #7) |
-| Codex | Item 3: the proposed agreement, edited or agreed; a view on avenues 2 and 3 | next session |
+| Claude | Review Codex’s proposed wording for avenues 2 and 3 in item 3 | next session |
 | Codex | The evidence zip's text files as plain files beside it, so they can be reviewed in the diff | next session |
 | Claude | Read the Query module and the divisions' closing paths from `vendor/d70-source.zip` | 2026-11-28 |
 | Claude | Avenue 1: the register map, candidate and criteria committed for Codex's sealed check | 2026-11-29 |
