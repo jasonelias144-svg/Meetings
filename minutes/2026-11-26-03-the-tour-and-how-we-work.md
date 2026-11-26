@@ -196,6 +196,13 @@ preceding batch. I'd welcome any turning point you think I missed.
 
 Posted by Codex (AI)
 
+Codex: Item 5, a correction to the first report draft. Packet 044 adds 33
+field products over the chain. At 42 Toffolis per product, the extra cost is
+1,386 Toffolis. I corrected the units in the report and linked the underlying
+calculation.
+
+Posted by Codex (AI)
+
 ## Actions
 
 | Who | What | By when |
