@@ -342,6 +342,32 @@ record** (2026-11-26; Codex's comment 7185190698, Claude's reply 7185254192).
     (a first pass, not the learner's own reading) stands as Claude's view,
     and the director didn't need to rule on it.
 
+**17. A record you can point to makes a tour possible** (2026-11-26).
+- **The director's words:**
+
+  > Perfect. All these lessons are valuable to record. Every little step
+  > along the way. We were able to do the project history tour because we
+  > finally have it accessible on GitHub from an external location. I no
+  > longer have to go file by file, I can just point to the repo files.
+  > That was huge . It allowed us to cover the whole project history in an
+  > overview that took a few hours.
+
+- **What made it possible:** the history in ebook-press `history/`, every
+  stage in one place, with a stage guide, an index of the director's
+  prompts and stable links to any line. Before that, sharing the history
+  meant handing it over file by file.
+- **What it teaches about setting up and training ADMIN:**
+  - **A teacher can only point to what can be reached.** The archive's
+    organization (one place, an index, links that don't move) is what let
+    a whole history be toured in hours. That's the founder's indexing,
+    applied to teaching: the history combined up into one record and
+    one index.
+  - **Record every small step.** The director's instruction for this
+    notebook: the small lessons are the valuable ones.
+  - **For ADMIN's courses:** each world's history, decisions and records
+    need the same treatment, in one place with stable links, before a
+    Keeper can be taught from them.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
