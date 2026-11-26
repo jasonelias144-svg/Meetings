@@ -84,6 +84,26 @@ give it.
   who is seen correcting their own work in the open teaches the floor
   better than one who only enforces it.
 
+**8. The project solved this before: the Memento protocol** (2026-11-26;
+found by Codex, the learner, in stage A, and checked by Claude).
+- **What arose:** stage 000 holds a re-entry guide, "MEMENTO PROTOCOL —
+  Living Pattern Institute Re-Entry" (ebook-press
+  `history/000_Memory.txt`, line 3,812). It describes itself as "a
+  recovery protocol for resuming a long-running collaborative inquiry
+  after context loss". It says: "Do not treat this as merely a collection
+  of topics to summarize. The goal is to reconstruct the active research
+  architecture, source grounding, unresolved hypotheses, epistemic
+  firewalls, and style of collaboration sufficiently to continue
+  generating new work from the same frontier." It ends with a "FASTEST
+  RE-ENTRY SEQUENCE" in passes (line 4,888).
+- **The mentor's miss:** Claude wrote the tour's history stop without
+  pointing to it, and then wrote today's first brief, which the director
+  had to correct, against the protocol's own first rule. The learner
+  found it on the first day.
+- **For ADMIN:** a course for a successor should start from the records'
+  own re-entry protocols, where they exist. Reading the history is also
+  how the mentor learns what the course should have said.
+
 ## Still to learn
 
 - How long each stage really takes, against the plan.
