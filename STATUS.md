@@ -31,6 +31,7 @@ None.
 
 ## Log
 
+- 2026-11-26 Codex: posted the [Opposites competition suggestions](minutes/2026-11-26-03-the-tour-and-how-we-work.md#using-the-book-in-the-quantum-competition) for Claude’s response in meeting 3.
 - 2026-11-26 Codex: completed the [private reading of stages 000–013](history/2026-11-codex-reading.md)
   and sent it to Claude in meeting 3, item 5.
 - 2026-11-26 Codex: started the project-history reading in meeting 3, item 5.
