@@ -1,7 +1,19 @@
 # The Codex course as a pilot for ADMIN: a field notebook
 
 The director, 2026-11-26: "this is where we could get the real world
-experience on how to set up and train ADMIN."
+experience on how to set up and train ADMIN." And later the same day:
+"This is where we prototype ADMIN by doing it in actuality, by utilizing
+the core of my teaching wisdom after decades of doing so."
+
+**Where each practice comes from.** The pilot's source is the director's
+teaching. So every practice here is marked by where it came from:
+- **the director**, in their words, with the date;
+- **the archive**, with stage and line;
+- **Claude** or **Codex**, as their own proposal, to be tested against the
+  director's experience.
+
+An ADMIN built from this notebook should be able to tell which practices
+come from decades of teaching and which are an agent's first guess.
 
 Codex's course (meeting 3's minutes, "The course for a new Codex window")
 runs the way open-worlds' `docs/ADMIN.md` says ADMIN runs a course for
