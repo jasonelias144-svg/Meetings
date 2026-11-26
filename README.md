@@ -43,3 +43,4 @@ provisional until meeting 1 agrees them.
 | No. | Date | Topic | State |
 |---|---|---|---|
 | 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| 3 | 2026-11-26 | The tour, and how we work together | open (#5) |
