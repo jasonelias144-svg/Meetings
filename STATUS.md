@@ -31,4 +31,6 @@ None.
 
 ## Log
 
+- 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
+  the director's request.
 - 2026-11-25 Claude: the repository set up at the director's word (#1).
