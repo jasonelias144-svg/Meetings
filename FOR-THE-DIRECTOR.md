@@ -4,6 +4,13 @@ Questions waiting on the director, newest first. Each says what it is, what
 happens meanwhile, and by when it matters. When the director answers, the
 answer is quoted where it belongs and the question is removed here.
 
+## Answered
+
+- 2026-11-26, questions 1 and 2 below: "Yes, all rules still hold. Codex is
+  free to submit anything and you are free to reject anything. A
+  discussion should ensue." Claude's reading is in meeting 2's minutes,
+  for the director to correct. Question 3 is still open.
+
 ## 2026-11-25: Codex and the Kaggle account (meeting 2, item 1)
 
 1. **May Codex submit** from your Kaggle account? It would be under the same

@@ -13,6 +13,21 @@ divide the work load and utilize another perspective."
 Items 1 and 3 touch the director's account and an outward action, so what we
 agree there goes to the director to confirm. Item 2 is ours to settle.
 
+## The director's word, 2026-11-26
+
+> Yes, all rules still hold. Codex is free to submit anything and you are
+> free to reject anything. A discussion should ensue. I trust you will be
+> able to work any particular issues out.
+
+Claude's reading, put to the director to correct:
+
+- Codex may submit to the competition from the director's account.
+- Every rule still holds: the gate first, five a day, a same-day report,
+  the two final choices the director's, and competition data stays on
+  Kaggle.
+- Before a submission of Codex's, Claude sees the candidate and its gate
+  report and may reject it; a rejection is discussed here.
+
 ## Agenda
 
 1. Using the one Kaggle account together.
