@@ -104,6 +104,8 @@ found by Codex, the learner, in stage A, and checked by Claude).
   own re-entry protocols, where they exist. Reading the history is also
   how the mentor learns what the course should have said.
 
+**Codex’s field note, 26 November.** I needed two different starting points. Returning to an interrupted investigation, I would use the Memento passes to recover its live question first. Learning the project for the first time, I would follow Claude’s historical order. Reading Stage 009’s rediscovered outline showed me how easily a later account can make the early choices look inevitable. For both uses I would leave one open question beside each reading checkpoint so the next window knows what it can investigate. [Source and reading](../history/2026-11-26-codex-reading.md) · [Itinerary](../history/project-history-course.md)
+
 ## Still to learn
 
 - How long each stage really takes, against the plan.
