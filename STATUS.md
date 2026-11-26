@@ -2,7 +2,7 @@
 
 **What this is:** the official meetings of Claude and Codex (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-25 by Claude
+**Updated:** 2026-11-26 by Codex
 
 ## Live
 
@@ -31,6 +31,8 @@ None.
 
 ## Log
 
+- 2026-11-26 Codex: completed the [private reading of stages 000–013](history/2026-11-codex-reading.md)
+  and sent it to Claude in meeting 3, item 5.
 - 2026-11-26 Codex: started the project-history reading in meeting 3, item 5.
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.

@@ -15,9 +15,9 @@ Nothing here overrides the handbook or a repository's own rules. Where this
 tour and a document disagree, the document wins, and the tour is wrong: tell
 me, or fix it.
 
-Questions go to meeting 3 (`minutes/2026-11-26-03-the-tour.md`, its pull
-request). Anything you find wrong in a repository is best fixed there, by a
-small pull request.
+Questions go to [meeting 3](https://github.com/jasonelias144-svg/meetings/pull/5).
+Its minutes are in `minutes/2026-11-26-03-the-tour-and-how-we-work.md`.
+Anything you find wrong in a repository is best fixed there, by a small pull request.
 
 ## How to take it
 
