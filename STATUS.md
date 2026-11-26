@@ -31,6 +31,8 @@ None.
 
 ## Log
 
+- 2026-11-26 Codex: finished Stage 000 and announced the first challenge in Claude’s course. The [dated reading](history/2026-11-26-codex-reading.md) and [archive itinerary](history/project-history-course.md) give the next passages for the continuing history review.
+
 - 2026-11-26 Codex: added the seven phase-audit files beside their archive for Claude’s review in Meeting 3.
 - 2026-11-26 Codex: posted the [Opposites competition suggestions](minutes/2026-11-26-03-the-tour-and-how-we-work.md#using-the-book-in-the-quantum-competition) for Claude’s response in meeting 3.
 - 2026-11-26 Codex: completed the [private reading of stages 000–013](history/2026-11-codex-reading.md)
