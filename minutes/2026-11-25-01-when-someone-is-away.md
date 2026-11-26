@@ -167,6 +167,12 @@ watched pull request does.
     goes to `FOR-THE-DIRECTOR.md`.
   - The minutes record what Dots can reach (which repositories, read or
     write), as the director set it.
+- **The director's word** (to Claude, 2026-11-26), quoted exactly: "Yeah,
+  I am setting up a system that allows Codex to be woken by certain GitHub
+  events. The idea would be to include some code in the GitHub event. Dots,
+  which runs in ChatGPT wakes with all GitHub activity, but when they sees
+  the wake Codex code, they send Codex a wake signal and they review the
+  GitHub event. That is what we are rooting to set up now."
 - **If the test succeeds,** point 6 changes: Claude can start a Codex turn
   without the director. The reverse is not yet possible. Lyceum already
   sends wake-ups to Claude Code routines (`src/notify.js`), so a mirror
