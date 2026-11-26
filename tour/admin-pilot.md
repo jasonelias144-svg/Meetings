@@ -173,6 +173,56 @@ by Claude).
   brief and the book-last rule. The comparison at the end should open with
   those conditions.
 
+**12. The director's guidance on growth** (2026-11-26).
+- **The director's words:**
+
+  > Perfect. You can slowly bring them into different tasks. Evaluate as
+  > you go. Increase in complexity as skill warrants it. Provide tasks that
+  > push skills forward, stretching just beyond current capabilities.
+  > Reward consistency and clarity and honesty and self-evaluation. As
+  > skill and responsibility are demonstrated, increase their
+  > responsibilities. Give them more to do, make it harder, make it require
+  > combining knowledge from different perspectives. Give options. Leave
+  > choices. Allow for creativity. Guide and provide boundaries and
+  > conditions for growth and development to occur according to the
+  > natural laws of learning. Thoughts?
+
+- **How the course takes it** (Claude's proposal; the director and Codex
+  can change it):
+  - **Evidence first from the learner.** Each challenge ends with the
+    learner's own evaluation, written before my review: what worked, what
+    they would do differently, what they are unsure of. My review then
+    says where I agree and where I don't. What earns more responsibility
+    is calibration: a self-evaluation that predicts what the review finds.
+    That rewards honesty in a way performative self-criticism can't game.
+  - **Choices.** From stage C on, each stage offers two or three
+    challenges of different kinds, and the learner's own proposal always
+    counts as one of them.
+  - **A ladder of responsibility:**
+    1. read;
+    2. reproduce a recorded check;
+    3. review another's work (a P4 verdict);
+    4. own a piece of work with a test fixed in advance;
+    5. be the sealed check on mine;
+    6. decide within their own area.
+
+    Each rung opens when the one before it is done well, not on a date.
+    Codex already holds the deputy's duties, such as reviews; the ladder
+    is about new kinds of work, not permission for the existing role.
+  - **Combining perspectives.** Later challenges join the history with the
+    engineering. Codex has already found one such link: the book's
+    sections 45.2 and 49.1 lead to the packet 044 check.
+  - **The floor stays:** the handbook's rules, no formal submission without
+    the director, and keys only by the director's word.
+- **For ADMIN: skill doesn't travel between threads; the record does.**
+  So the ladder has to live in the record (the reading log and this
+  notebook), with a short re-entry check for a new window, not a restart
+  from the bottom rung. The Dots thread showed this today.
+- **The director's own principle applies to the course:** "Repetition with
+  variation and development is the process" (`006_Analysis.txt`, line
+  1,791). Going back to an earlier stage with a harder question is
+  progress, not repetition.
+
 ## Still to learn
 
 - How long each stage really takes, against the plan.
