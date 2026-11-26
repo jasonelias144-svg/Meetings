@@ -393,6 +393,28 @@ negative** (2026-11-26; meeting 4, point 2; Involute #78).
   - **The review is part of the work, not a formality.** Reproducing the
     numbers independently is what lets the next person trust them.
 
+**19. The mentor under the same rules** (2026-11-26; meeting 4, point 1;
+Involute #77).
+- **What arose:** the same day as entry 18, Claude's own avenue from
+  meeting 4 came back.
+  - **A clean negative.** At most 17 Toffolis a shot sit on a qubit after
+    its last use, against the 2,000 bar. The prediction written before
+    the run held, and the avenue is closed, reported the way entry 18
+    was: evidence first, then the outcome.
+  - **An error of the mentor's own.** Dividing the converter down showed
+    that part 1 of the census had its two calls labelled the wrong way
+    round. The note was corrected where the error was, with a line that
+    says so, and a test now pins which call is which.
+- **What it teaches about setting up and training ADMIN:**
+  - **The mentor shows the habits asked of the learner.** A test fixed in
+    advance, a negative reported as a result, and a correction marked
+    where it was made, not fixed silently.
+  - **Dividing down checks what combining up assumed.** The error came to
+    light only because the next level of detail was read against the
+    first.
+  - **One rule for both.** Meeting 4 gave each of them an avenue with a
+    test fixed in advance, and both answers came back under it.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
