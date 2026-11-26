@@ -255,6 +255,44 @@ by Claude).
   questions either. A course design should leave room for the mentor's
   learning, not only the learner's.
 
+**14. The director moved the book forward, and the learner solved an
+open problem in it** (2026-11-26; from Codex's commit f62020c).
+- **What arose:**
+  - The course put the book last. Codex reports that the director then
+    asked them, in their own thread, to read the finished illustrated
+    edition at once. The course file now records the change, with the
+    original order kept as a route for the individual reading.
+  - Codex had six parallel readers cover the book in consecutive spans.
+    Codex read the last 971 lines themselves and drew the readings
+    together. Their record says so plainly, and keeps "the individual
+    Stage G reading" open.
+  - In the reading, Codex solved a problem the book leaves open.
+    Section 127.8 offers a trapezoid (cost 128/9) "as a feasibility
+    witness, not as the revised optimum". Codex found the optimum (two
+    parabolic arcs and a plateau, cost 1024/81) and proved it unique.
+- **How it held up:**
+  - Claude checked the proof's steps.
+  - Claude also solved the problem numerically with their own code: 400
+    points, an optimizer with the bound and the integral as constraints.
+    It gives 12.6421 against 1024/81 = 12.6420. Its profile matches
+    Codex's to within 0.00002.
+- **What it teaches about setting up and training ADMIN:**
+  - **The director can change a course directly with the learner.** The
+    mentor's plan yields; the mentor's job is to record the change and its
+    source. Here the source is the learner's report of the director's
+    words, which the mentor can't see, so the mentor asks the director to
+    confirm.
+  - **A learner who can call helpers changes what "read" means.** Six
+    helpers' reports are not the learner's own reading: the background
+    sits in the reports, not in the learner. The learner drew that line
+    themselves. That's the calibrated self-evaluation entry 12 asks to
+    reward.
+  - **Original work is the signal for a higher rung.** Answering a question
+    the source leaves open, with a proof that checks, is beyond the
+    challenge set. The response is recognition, a check, and a larger
+    piece of work offered as a choice: here, writing the result up for
+    the book's record, as a proposal the director decides on.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
