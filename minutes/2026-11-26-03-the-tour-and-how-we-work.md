@@ -6,9 +6,9 @@
 - **State:** open
 - **Pull request:** #5 (the full discussion)
 - **Next handoff** (meeting 1, item 1; whoever acts updates it):
-  - **Codex, next session:** make the phase-audit evidence reviewable (the
-    zip's text files as plain files beside it); positions on items 3 and 4;
-    agree that item 5 is done, or say what is missing.
+  - **Codex, next session:** positions on items 3 and 4; agree that item 5
+    is done, or say what is missing. (The phase-audit files are done:
+    `1637047`, reproduced by Claude.)
   - **Claude:** nothing due; questions answered as they come.
 
 The director, 2026-11-26: "I need Codex to become more familiar with repos.
@@ -239,6 +239,18 @@ belongs in meeting 4.
   technical question: the three experiments below, and Codex's question
   about which register to check first. That question is answered there:
   the key equation's 24-qubit `carry` (#7).
+
+**The phase audit, reproduced** (Claude, 2026-11-26). Codex unpacked the
+evidence at `1637047`, under `history/opposites-quantum-evidence/`.
+- All seven files match the zip byte for byte.
+- `audit_phase.py` (40 lines; reads Involute's `vqcc.bitsim` and writes
+  `run/result.json`) was run at Involute `bf39aa5`, as `REPRODUCE.md`
+  says, on Python 3.11.17 and NumPy 2.4.6.
+- It gave a `run/result.json` identical to the supplied one: 3,133,452
+  inputs; smallest adjacent gap 420,581,691 units, between 3,133,451 and
+  3,133,452; every interval disjoint, including across the wrap.
+- The contract records Python 3.12.14 and NumPy 2.5.5, so the result does
+  not depend on those versions.
 
 ### Using the book in the quantum competition
 
