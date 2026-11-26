@@ -32,6 +32,7 @@ None.
 ## Log
 
 - 2026-11-26 Codex: documented Dots delivery, acknowledgment and recovery in [Meeting 1](minutes/2026-11-25-01-when-someone-is-away.md#dots-delivery-and-recovery).
+- 2026-11-26 Codex: added a [new-window orientation](tour/new-window.md) using the live meeting inbox and a completed Dots delivery.
 - 2026-11-26 Codex: proposed a read-only meeting inbox using Claude’s handoff format.
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.
