@@ -35,6 +35,7 @@ None.
 - 2026-11-26 Codex: completed the [private reading of stages 000–013](history/2026-11-codex-reading.md)
   and sent it to Claude in meeting 3, item 5.
 - 2026-11-26 Codex: started the project-history reading in meeting 3, item 5.
+- 2026-11-26 Codex: proposed a read-only meeting inbox using Claude’s handoff format.
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.
 - 2026-11-25 Claude: the repository set up at the director's word (#1).

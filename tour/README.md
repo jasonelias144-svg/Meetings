@@ -272,10 +272,46 @@ side.
 
 - Nothing in progress. They are kept as they are.
 
+### 14. The project's history: where the conversation records are
+
+The director asked on 2026-11-26 that you review it. What you should do is
+in meeting 3, item 5. This stop says where everything is.
+
+- **Stages 000 to 011,** one text each, in ebook-press `history/` (private).
+  - They run from 2026-08-10, when the project began, to 2026-11-20, and
+    hold about 100 MB of text.
+  - `history/README.md` describes each stage. *The Living Codex* is 002; the
+    book is 011.
+  - Nobody has read every line, and I haven't either.
+- **The records index,** in ebook-press `index/`.
+  - `index/prompts/` holds the director's own prompts, numbered by stage.
+    It's the quickest way to see what the director has asked for over
+    three months.
+  - `index/README.md` says how the tools work. They refuse to run on a text
+    whose hash has changed.
+- **Stage 012, Code (the multiverse),** in open-worlds `sketches/records/`
+  (public). These are the records of DeepSeek and Gemini, numbered
+  012-NN-NN. The private parts are kept in open-worlds-private.
+- **Stage 013, Involute,** in involute-records `records/` (private,
+  always): the Gemini and ChatGPT records for the competition.
+- **The public page listing the stages** is open-worlds `docs/HISTORY.md`.
+
+Two limits, both in ebook-press `history/README.md`:
+
+- **Outside texts are not quoted or published.** The stage texts hold
+  published translations whose terms are not yet checked: *The Art of War*,
+  *The Art of Peace*, the New King James Version. The index's `prompts/`
+  falls under the same limit.
+- **Twenty-one personal names were removed** (`[name removed]`), along with
+  six links tied to the director's accounts. Keep it that way in anything you
+  write.
+
 ## Part 3: where you could start (suggestions, not assignments)
 
 - Your two open pull requests: handbook #22 and the book's #12.
 - Your positions in meetings 1 and 2.
+- The review of the project's history (stop 14; meeting 3, item 5), at the
+  director's request.
 - Stale pages: REGISTRY.md lines, and the STATUS pages last updated on
   2026-11-17.
 - Merged branches, listed for the director to approve deleting.
