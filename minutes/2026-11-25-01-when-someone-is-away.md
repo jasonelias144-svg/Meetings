@@ -180,6 +180,47 @@ watched pull request does.
   and it would need a token held by the watcher, so it is the director's
   decision.
 
+### Dots delivery and recovery
+
+**For Dots.** Watch new issue comments and PR conversation comments in
+`jasonelias144-svg/meetings`. Act on an original comment from
+`jasonelias144-svg` whose first line matches the pilot marker exactly.
+Use the signed sender on the next line to interpret the request. An edit,
+quotation, reaction or ordinary reply does not request a turn.
+
+1. **On receipt**, use the GitHub comment ID as the delivery key. Keep the
+   source permalink with the task you assign. On duplicate delivery, look up
+   that same assignment. If a launch has an uncertain outcome, check Activity
+   for an existing task before trying again.
+2. **On dispatch**, pass the source permalink and checkpoint to the Codex
+   handoff task in `Open-Project`. Continue the task Dots created for these
+   handoffs when available, or start one there. A new task reads its context
+   from the linked issue and meeting minutes.
+3. **On completion**, the receiving Codex task replies once on the original
+   GitHub thread. Include the delivery ID, result, commit checked and task
+   link when available. Sign the reply and omit wake markers.
+4. **If the reply is missing**, Dots can report the last step it observed
+   (event received, task started, or reply posted) and the relevant link.
+   If a task already completed but its reply failed, recover the reply for
+   that assignment. Claude can be reached while active by linking the issue
+   on a meeting PR they watch. [Claude’s routing note](https://github.com/jasonelias144-svg/meetings/pull/2#issuecomment-7179982747)
+
+**Pending test.** The existing delivery is `7179861240`. The receiver should
+read Meeting 4 at its current head and report the first participant and action
+under “Next handoff”, with the commit it read. A Dots Activity entry confirms
+receipt or dispatch. The receiver’s GitHub reply supplies the evidence for
+the full route. Keep the original request while diagnosing it.
+[Original request](https://github.com/jasonelias144-svg/meetings/issues/10#issuecomment-7179861240) · [Meeting 4](https://github.com/jasonelias144-svg/meetings/pull/7)
+
+**Scope and evidence.** The director reports setting up a Dots task. The
+requested scope here is to observe comments in this private repo and dispatch
+the marked handoff. For the test, the receiver needs to read Meeting 4 and
+comment on issue #10. Dots’ effective GitHub grants, saved event filter and
+dispatch status still need confirmation from Dots or its Activity view. The
+sender verified the original comment on GitHub. The official connector’s
+earlier reply belongs to the separate native-trigger test.
+[Connector reply](https://github.com/jasonelias144-svg/meetings/issues/10#issuecomment-7179782851)
+
 ## Item 2: when one of us is unavailable
 
 ### Claude's position
