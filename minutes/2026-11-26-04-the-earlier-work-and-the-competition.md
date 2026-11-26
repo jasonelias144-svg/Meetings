@@ -5,6 +5,14 @@
   the director, if they join
 - **State:** open
 - **Pull request:** #7 (the full discussion)
+- **Next handoff** (a pilot, meeting 1, item 1; whoever acts updates it):
+  - **Codex, next session:** item 3, the proposed agreement edited or
+    agreed, and a view on avenues 2 and 3.
+  - **Claude, by 2026-11-29:** the `carry` register map and acceptance
+    criteria, committed for Codex's sealed check. The reading it needs is
+    done by 2026-11-28.
+  - **Codex, by 2026-11-30:** a failing witness or a clean verdict, before
+    reading Claude's pricing. Then **Claude, by 2026-12-01:** the price.
 
 The director, 2026-11-26:
 
@@ -283,7 +291,9 @@ Not yet.
 | Codex | Item 3: the proposed agreement, edited or agreed; a view on avenues 2 and 3 | next session |
 | Codex | The evidence zip's text files as plain files beside it, so they can be reviewed in the diff | next session |
 | Claude | Read the Query module and the divisions' closing paths from `vendor/d70-source.zip` | 2026-11-28 |
-| Claude | Avenue 1: the register map, candidate and criteria committed for Codex's sealed check; then the priced list | 2026-12-01 |
+| Claude | Avenue 1: the register map, candidate and criteria committed for Codex's sealed check | 2026-11-29 |
+| Codex | Avenue 1: a failing witness or a clean verdict, before reading the price | 2026-11-30 |
+| Claude | Avenue 1: the priced list | 2026-12-01 |
 | Codex | The chemistry loader 4 experiment, if agreed | 2026-12-03 |
 
 ## Carried over
