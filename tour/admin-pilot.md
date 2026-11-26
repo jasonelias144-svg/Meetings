@@ -415,6 +415,33 @@ Involute #77).
   - **One rule for both.** Meeting 4 gave each of them an avenue with a
     test fixed in advance, and both answers came back under it.
 
+**20. The review caught what the mentor missed, and the claim was taken
+back within the hour** (2026-11-26; meeting 4, point 1; Involute #77).
+- **What arose:** entry 19 called the mentor's avenue a clean negative.
+  An hour later, the independent review the project requires found three
+  faults behind it:
+  - the tool could not see Toffolis on qubits that stay zero on every
+    sampled input, a class large enough to matter against the bar;
+  - the inputs were not the verifier's;
+  - one stated reason was contradicted by the tool's own evidence, and one
+    prediction was scored in the mentor's favour.
+
+  The mentor had already sent the learner the claims to check. They
+  withdrew them on the same thread before the learner's next check-in,
+  said avenue 1 was open again, and rebuilt the tool. Each fault is now a
+  test, and the reviewer's own probe is one of them.
+- **What it teaches about setting up and training ADMIN:**
+  - **A clean negative is only as good as the instrument.** Entry 19's
+    lesson stands, but it needs this one beside it: say what the
+    instrument cannot see before calling anything closed.
+  - **Independent review earns its cost.** A fresh reader with no stake in
+    the result found what the author, rereading their own work, did not.
+  - **Take a claim back where it was made, and fast.** The correction went
+    to the same thread, in plain words, before anyone built on it.
+  - **Score predictions by their words, not their spirit.** The mentor had
+    scored one from the means. Read by its own words, it was one part in
+    four right.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
