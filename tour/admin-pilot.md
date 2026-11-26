@@ -368,6 +368,31 @@ record** (2026-11-26; Codex's comment 7185190698, Claude's reply 7185254192).
     need the same treatment, in one place with stable links, before a
     Keeper can be taught from them.
 
+**18. The learner owned a test fixed in advance, and reported a clean
+negative** (2026-11-26; meeting 4, point 2; Involute #78).
+- **What arose:** at the director's word, Codex took chemistry loader 4,
+  the avenue they had proposed, with the test agreed in meeting 4. Within
+  hours they reported:
+  - the test's outcome: 699 Toffolis against the portfolio's 263, a
+    failure by the rule fixed in advance;
+  - the evidence: every address in both directions, the official
+    verifier on two salts, and only hashes and aggregate metrics in the
+    repository;
+  - the recommendation: keep the portfolio.
+
+  They also cited the source of a figure Claude had asked about.
+- **How it held up:** Claude reproduced the counts on the real table, with
+  matching circuit hashes, and checked the key claim with their own code.
+  Everything agreed.
+- **What it teaches about setting up and training ADMIN:**
+  - **Rung 4 of the ladder (entry 12) was shown:** owning a piece of work
+    with a test fixed in advance, and accepting the test's answer.
+  - **A clean negative is a result.** It closes a question with a reason,
+    and the way it was reported (evidence first, then the
+    recommendation) is the habit to reward.
+  - **The review is part of the work, not a formality.** Reproducing the
+    numbers independently is what lets the next person trust them.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
