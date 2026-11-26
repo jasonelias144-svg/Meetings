@@ -1,0 +1,40 @@
+{
+  "claim_id": "AMTO49_INVSQRT_FINAL_PHASE",
+  "mathematics": {
+    "assertion_tested": "Every admissible input has a closed final-phase interval disjoint from every other input under the pinned local integer reference, including across the phase wrap.",
+    "coefficient_domain": "Exact integers with phase modulo 2^64",
+    "conventions": "One turn is 2^64 units; closed tolerance bounds. Unwrap x=1 at one turn, then enumerate x in increasing order. Check neighboring intervals strictly separated and the last-to-first circular gap.",
+    "inputs": [
+      "All integer x from 1 to 3133452"
+    ],
+    "bounds": {
+      "min_x": 1,
+      "max_x": 3133452,
+      "precision_bits": 24
+    },
+    "non_claims": [
+      "No circuit cost or lower bound on qubits; no official Kaggle verifier execution. Shared intermediate functions may still use input-dependent corrections."
+    ]
+  },
+  "execution_artifacts": [
+    "audit_phase.py",
+    "vqcc/bitsim.py",
+    "vqcc/kmx.py",
+    "vqcc/__init__.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.5.5"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

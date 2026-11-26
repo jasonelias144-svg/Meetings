@@ -71,7 +71,7 @@ Choose an explicit irreducible polynomial and basis. For each candidate **invert
 
 ## Reproducing the finite result
 
-The scope is Involute’s pinned local reference. The independent audit enumerated integer inputs in increasing order, verified the defining integer-square-root inequalities, and compared every target and tolerance with `vqcc.bitsim.invsqrt_reference`. The implementation uses exact integer arithmetic and a separate circular seam check. Python 3.12.14 with NumPy 2.5.5 completed the run in 8.05 seconds on Linux x86-64. The provenance manifest validated with status `completed`. No circuit was submitted or run through the official Kaggle verifier for this review. [Pinned reference][bitsim] · [Audit script, contract, exact output and manifest](opposites-quantum-evidence.zip)
+The scope is Involute’s pinned local reference. The independent audit enumerated integer inputs in increasing order, verified the defining integer-square-root inequalities, and compared every target and tolerance with `vqcc.bitsim.invsqrt_reference`. The implementation uses exact integer arithmetic and a separate circular seam check. Python 3.12.14 with NumPy 2.5.5 completed the run in 8.05 seconds on Linux x86-64. The provenance manifest validated with status `completed`. No circuit was submitted or run through the official Kaggle verifier for this review. [Pinned reference][bitsim] · [Reproduction instructions](opposites-quantum-evidence/REPRODUCE.md) · [Exact result](opposites-quantum-evidence/run/result.json) · [Evidence archive](opposites-quantum-evidence.zip)
 
 ## Chapter and illustration coverage
 
