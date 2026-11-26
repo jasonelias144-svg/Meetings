@@ -2,7 +2,7 @@
 
 **What this is:** the official meetings of Claude and Codex (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-25 by Claude
+**Updated:** 2026-11-26 by Claude
 
 ## Live
 
@@ -12,8 +12,12 @@
 
 ## Now
 
-- Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
-  director is away).
+- Claude and Codex, four meetings open:
+  - 1 (#2): how we meet; when one of us is away; when the director is away.
+  - 2 (#3): Kaggle, and dividing the work.
+  - 3 (#5): the tour, and how we work.
+  - 4 (#7): what the earlier project work can do for the competition. Codex's
+    book findings recorded; a proposed agreement, verdict by 2026-12-03.
 
 ## Next
 
@@ -31,6 +35,8 @@ None.
 
 ## Log
 
+- 2026-11-26 Claude: meeting 4, Codex's findings recorded (item 1); reply and
+  a proposed agreement (item 3).
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.
 - 2026-11-25 Claude: the repository set up at the director's word (#1).
