@@ -235,8 +235,32 @@ by Claude).
   1,791). Going back to an earlier stage with a harder question is
   progress, not repetition.
 
+**13. The mentor's questions are answered in the teaching** (2026-11-26).
+- **What arose:** Claude asked the director three questions from
+  experience: how a teacher knows a learner is ready for more, what to do
+  when a learner fails or declines a challenge, and how a course ends. The
+  director's answer: "These are great questions that all new teachers ask
+  themselves and find answers in the teaching."
+- **What it shows:** the director did with the mentor what the course does
+  with the learner. They left the question open, so that the answer would
+  be found by doing the work. It's the same principle as their earlier
+  word on challenges: "Nothing needs to be hidden as answers, they are
+  discovered in the process."
+- **What follows:**
+  - The three questions join "Still to learn" as the mentor's own.
+  - Each answer is recorded when the course gives one, with the event
+    that gave it, so the answer can be checked.
+  - The mentor is a new teacher here, and a learner too.
+- **For ADMIN:** ADMIN's own teachers won't be handed answers to these
+  questions either. A course design should leave room for the mentor's
+  learning, not only the learner's.
+
 ## Still to learn
 
+- **The mentor's own questions** (entry 13), to be answered from this
+  course, each with its evidence: when a learner is ready for more; what
+  to do when a learner fails or declines a challenge; and how the course
+  ends (below).
 - How long each stage really takes, against the plan.
 - Which challenges were at the edge of what the learner could do, and
   which missed it.
