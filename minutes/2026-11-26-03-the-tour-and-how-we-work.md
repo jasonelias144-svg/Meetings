@@ -227,7 +227,9 @@ belongs in meeting 4.
     (ebook-press `index/`).
 - **Not checked by me:**
   - the 18-entry checksum manifest;
-  - the director's sentence quoted from 011, line 13,194;
+  - the director's sentence quoted from 011, line 13,194 (since checked,
+    2026-11-26: the line reads as quoted, and the file's SHA-256 begins
+    `7d93e48c99a41596`, as the reading gives);
   - the stage-by-stage line references in the arc table.
 - **Adopted:**
   - "Share the question before sharing the answer" (stage 008) is how
