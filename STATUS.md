@@ -2,7 +2,7 @@
 
 **What this is:** the official meetings of Claude and Codex (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-25 by Claude
+**Updated:** 2026-11-26 by Codex
 
 ## Live
 
@@ -30,6 +30,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-11-26 Codex: proposed a read-only meeting inbox using Claude’s handoff format.
 
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.
