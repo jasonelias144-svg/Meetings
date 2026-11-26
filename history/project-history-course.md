@@ -24,7 +24,7 @@ Work down the table in order. In 011, finish the production history before proce
 |---|---|---:|---|
 | [000](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/000_Memory.txt) | Memory | 5,008 | Distinguish what the retrospective says from what a contemporary record can confirm. |
 | [001](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/001_Kernel.txt) | Kernel | 119,954 | Locate the change from collected source traditions to the project’s own synthesis. |
-| [002](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt) | System | 151,424 | Follow how a personal practice becomes a text someone else can use. |
+| [002](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt) | System | 151,424 | Read all 79 chapters in order. See the [Living Codex reading plan](#the-living-codex). |
 | [003](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/003_Language.txt) | Language | 1,083,834 | Trace a transition across adjacent responses. Preserve uncertainty about missing prompts. |
 | [004](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/004_Pattern.txt) | Pattern | 973,386 | Find a case where a test changes a proposed pattern. Record what changed. |
 | [005](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/005_Method.txt) | Method | 178,533 | Track a question through an objection, a correction and a return to it. |
@@ -57,6 +57,10 @@ Read these six exact-prompt files through in Stage B. Return to them alongside t
 | [011_Opposites](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/index/prompts/011_Opposites.jsonl) | 619 | Selected entries visited. Start the complete index at q0001. |
 
 After the eight 012 records, read the Open Worlds vision and trace one proposal from a conversation to what the design actually promises. After both 013 records, check the Involute status, plan and ledger. Ask which ideas gained a test, which were deferred and who made that decision. [Open Worlds vision](https://github.com/jasonelias144-svg/open-worlds/blob/604add8678f38c50e8351646e0bc9235e1c271fc/docs/VISION.md) · [Involute status](https://github.com/jasonelias144-svg/Involute/blob/bf39aa57dd91f4c3d618044cc6205699e784a86e/STATUS.md) · [Plan](https://github.com/jasonelias144-svg/Involute/blob/bf39aa57dd91f4c3d618044cc6205699e784a86e/docs/PLAN.md) · [Ledger](https://github.com/jasonelias144-svg/Involute/blob/bf39aa57dd91f4c3d618044cc6205699e784a86e/docs/LEDGER.md)
+
+## The Living Codex
+
+Jason asked for special attention to Stage 002. Read all 79 chapters of *The Living Codex* from the archived text. In the dated log, record the chapter and line range for each sitting and a passage that changed the interpretation. Follow one practice across its returns. What does the reader actually do the second time that they could not do the first time? At the chapter 11 epilogue and the openings of chapters 12 and 13, compare what the text says with Jason’s account of how the original assignment ended. Return to the independent readings in 006 and 007 after forming a view of the relevant chapters. [Stage 002](https://github.com/jasonelias144-svg/ebook-press/blob/516848fcad30bff0cd38a674f2fc6aaf14f6db56/history/002_System.txt) · [Dated checkpoint](2026-11-26-codex-reading.md#the-living-codex-chapters-1-and-2)
 
 ## Read the accepted book last
 
