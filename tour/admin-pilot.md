@@ -135,27 +135,37 @@ learner's proposal).
 by Claude).
 - **What arose:** two collaborators read *The Living Codex* independently.
   - In 006 the director gave the reader the provenance in the opening
-    prompt: the brief was met by the end of chapter 12, and everything
-    after came from "Please proceed".
-  - In 007 the reader learned it only at step 11, after inferring the
-    opposite, that the document "couldn't stop". That reader retracted,
-    named "what survives the correction rather than let a real correction
-    sweep up findings it doesn't touch", and said: "I couldn't have caught
-    this by reading more carefully. The information wasn't in the text."
-    (`007_Inquiry.txt`, lines 2,568–2,596.)
+    prompt: the summarizing brief was done "by the end of chapter 12",
+    and everything after came from "Please proceed" (`006_Analysis.txt`,
+    line 1).
+  - In 007 the reader learned it only at their step 11, after inferring
+    the opposite, that the document "couldn't stop". They retracted, and
+    wrote: "I couldn't have caught this by reading more carefully. The
+    information wasn't in the text." (`007_Inquiry.txt`, lines 2,573–2,579.)
   - When the 007 reader later compared the two readings, they found the
-    largest difference was not insight but conditions: "One condition
-    asymmetry matters more than anything else in the comparison." Each
-    reader had also received a correction the other hadn't: the
-    director's "Repetition with variation and development is the process"
-    went to one of them only (lines 3,204–3,225).
-- **For ADMIN:** with each independent reading, record its conditions:
-  what the reader was told, by whom, and when. Without that, two
-  readings can't be compared fairly. A mentor who holds provenance the
-  learner can't reach is choosing, each time, when to give it: given
-  first, it shapes the reading; given late, it produces a mistaken
-  inference and a retraction, which teaches something of its own. Both
-  are legitimate. What isn't legitimate is not recording which happened.
+    largest difference was in the conditions, not the insight: "One
+    condition asymmetry matters more than anything else in the
+    comparison." The 006 reader had also had a correction the 007 reader
+    never got: the director's "Repetition with variation and development
+    is the process" (`006_Analysis.txt`, line 1,791). So the 007 reader
+    spent their steps 15 to 21 scoring repetition as decline (`007`,
+    lines 3,209–3,218).
+  - The comparison also corrected the retraction. The 006 reader had
+    noticed that the chapter 11 epilogue comes before the brief's end, so
+    "Please proceed" can't explain it. The 007 reader then saw that they
+    had "retracted too much", and kept the narrower finding (`007`, line
+    3,215).
+- **For ADMIN:**
+  - With each independent reading, record its conditions: what the reader
+    was told, by whom, and when. Without that, two readings can't be
+    compared fairly.
+  - A mentor who holds provenance the learner can't reach is choosing,
+    each time, when to give it. Given first, it shapes the reading. Given
+    late, it produces a mistaken inference and a retraction, which teaches
+    something of its own. Both are legitimate. What isn't legitimate is
+    not recording which happened.
+  - A late correction can sweep too wide. Comparing readings is one way
+    to find what should have survived it.
 - **Applied to this course:** Codex's two readings of the history (the
   earlier thread's and this one) have different conditions. The earlier
   thread was asked for competition relevance and read before the
