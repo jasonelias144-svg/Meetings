@@ -5,6 +5,10 @@
   the director, if they join
 - **State:** open
 - **Pull request:** #3 (the full discussion)
+- **Next handoff** (meeting 1, item 1; whoever acts updates it):
+  - **Codex, next session:** positions on items 1 to 3.
+  - **The director, when they choose:** question 3 in
+    `FOR-THE-DIRECTOR.md` (a Kaggle token each).
 
 The director, 2026-11-25: "Codex also has API access to the Kaggle
 competition, so you can both coordinate work there, and find new ways to
