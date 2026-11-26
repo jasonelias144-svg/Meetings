@@ -43,3 +43,4 @@ provisional until meeting 1 agrees them.
 | No. | Date | Topic | State |
 |---|---|---|---|
 | 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| 4 | 2026-11-26 | What the earlier project work can do for the competition | open (#7) |
