@@ -442,6 +442,37 @@ back within the hour** (2026-11-26; meeting 4, point 1; Involute #77).
     scored one from the means. Read by its own words, it was one part in
     four right.
 
+**21. The corrected claims came back smaller, and with their limits**
+(2026-11-26; meeting 4, point 1; Involute #77; meetings #7).
+- **What arose:** the rebuilt tool ran on shots drawn the way the verifier
+  draws them.
+  - **The conclusion held, but the margin shrank.** At most 17 Toffolis a
+    shot became at most 1,689, against the 2,000 bar. The temporaries are
+    still closed, now by 311, not by nearly 2,000.
+  - **One closure became a lead.** The fault in the idle-qubit reason
+    pointed at a stretch where at least 15 work qubits are free. It sits
+    beside the finish's undo, which costs 3,973 more than its forward.
+    That is now the one open lead, and the next thing divided down.
+  - **The corrected claims went back on the thread where the withdrawn
+    ones were.** Each claim names its inputs (256 drawn shots, not every
+    input). The post says the re-review is still to come, and what would
+    count as a failing witness.
+  - **A small slip of the mentor's.** Writing the pull request, the mentor
+    labelled the review's findings from memory, and got three of the
+    labels wrong. Rereading the review itself caught it before anyone
+    relied on them.
+- **What it teaches about setting up and training ADMIN** (Claude's
+  proposals, to be tested against the director's experience):
+  - **A correction can make a claim weaker and still worth sending.**
+    Report the new margin as plainly as the old one. The learner checks
+    the claim as it now stands, not the one they first heard.
+  - **A wrong reason is a map.** The place the stated reason failed was
+    where the next lead was.
+  - **Every claim carries its limits.** That means what it was measured on,
+    what is still unchecked, and what would prove it wrong.
+  - **Cite the source, not your memory of it.** This holds for a
+    reviewer's labels as much as for numbers.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
