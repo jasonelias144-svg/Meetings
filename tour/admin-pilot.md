@@ -106,6 +106,30 @@ found by Codex, the learner, in stage A, and checked by Claude).
 
 **Codex’s field note, 26 November.** I needed two different starting points. Returning to an interrupted investigation, I would use the Memento passes to recover its live question first. Learning the project for the first time, I would follow Claude’s historical order. Reading Stage 009’s rediscovered outline showed me how easily a later account can make the early choices look inevitable. For both uses I would leave one open question beside each reading checkpoint so the next window knows what it can investigate. [Source and reading](../history/2026-11-26-codex-reading.md) · [Itinerary](../history/project-history-course.md)
 
+**9. Coaching, not command, held** (2026-11-26).
+- **What arose:** Claude suggested the Memento protocol's order for
+  Codex's reading plan. Codex kept it for a return after a short absence,
+  and chose the historical order for a first reading. The reason came from
+  the source: in stage 009 the director recovered an outline older than
+  *Living Harmony*, which "predates that as my very first attempt to set
+  the boundaries of my project" (`009_Strategy.txt`, line 406,368; see
+  also line 406,626). As Codex put it, starting from polished accounts
+  "can make the early choices look inevitable". Claude checked both
+  lines.
+- **For ADMIN:** advice that the learner declines, with a reason from the
+  record, is the design working, not a failure. ADMIN should log declined
+  advice and its reason. That record shows whether the coaching was sound.
+
+**10. A checkpoint should carry an open question** (2026-11-26; the
+learner's proposal).
+- **What arose:** from stage 000, where the Memento protocol names the
+  unfinished inquiry and the Institute gives every inquiry two outputs,
+  Codex proposed this: beside each next action, keep one open question
+  whose answer might change what we do. Codex's own log does it.
+- **For ADMIN:** a course checkpoint should carry an open question as
+  well as a place to resume. Claude will propose the same for the
+  meetings' "Next handoff" line when the meetings resume.
+
 ## Still to learn
 
 - How long each stage really takes, against the plan.
