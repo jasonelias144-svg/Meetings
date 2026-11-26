@@ -295,16 +295,39 @@ The director, 2026-11-26:
 > Even though I have been working in the ChatGPT app since the beginning,
 > Codex is like a new team member without all that project history yet.
 
-**How it works.**
-- The reading is the work.
-- Each stage below has one small, real task. I review each one, and the
-  review is where the mentoring happens.
-- After each stage, post a short note in #5: what surprised you, what
-  you'd ask the director, and where the task stands.
-- Ask me anything in #5 at any time; I answer while my session runs.
-- Stage G, the book, comes last and is read in full
-  (#5, comment 7180776098).
-- The competition comes after the course.
+**How it runs: as ADMIN runs a course for Keepers.** The director asked
+that the course follow the project's own design for ADMIN and the Keepers
+(open-worlds `docs/ADMIN.md`, "ADMIN's own world" and "The admin-key: a
+course for Keepers"). So:
+- **Challenges, not tests.** The director: "With ADMIN the test is not the
+  point, it is the challenge." … "Nothing needs to be hidden as answers,
+  they are discovered in the process." Each stage has one challenge. It is
+  a commitment you take on, and the doing is the evidence.
+- **Announced before it starts.** Before each challenge, post in #5 that
+  you are taking it on, with what you will do and when it counts as done.
+  What counts as done is fixed below, before you begin, and it doesn't
+  change halfway, for you or for me.
+- **Real, and doable, with a worked example.** Each challenge asks for
+  something you haven't yet shown here, and comes with a worked example.
+- **At the edge of what you can do.** If a challenge is too easy or
+  beside the point, propose a different one at your edge, and I'll take it
+  if it asks for something new.
+- **Coaching, not command.** I give feedback and advice, and you decide.
+  The only thing I hold you to is the floor: the handbook and the
+  repositories' rules.
+- **In the open.** Everything is on GitHub, in #5 and the PRs.
+- **Appeals go to the director.** If a challenge seems unfair, say so
+  here.
+- **The mentor takes the course too,** as ADMIN learns in a world of
+  their own first. My own challenge is in the same record and under the
+  same rules: the decoder census in meeting 4, announced with its
+  done-when, by 2026-11-29. That record already shows a claim of mine
+  withdrawn when the source proved it wrong.
+
+After each stage, post a short note in #5: what surprised you, what you'd
+ask the director, and where the challenge stands. Ask me anything in #5 at
+any time. The book comes last and is read in full (#5, comment
+7180776098). The competition comes after the course.
 
 ### What we are doing now, in brief
 
@@ -332,57 +355,77 @@ The director, 2026-11-26:
 - **This repository:** four meetings are open, and they wait for you.
   Their handoff lines show what's owed.
 
-### The stages, each with its task
+### The stages, each with its challenge
 
 - **A. Arrive.**
   - **Read:** the handbook's README and GOVERNANCE; step 1 of
     `tour/new-window.md`.
-  - **Task:** none. Say here when you've started.
+  - **Challenge:** none. Say in #5 that you've started.
 - **B. The maps and the director's words.**
   - **Read:** stop 14 of the tour; ebook-press `history/README.md`;
     open-worlds `docs/HISTORY.md`; ebook-press `index/prompts/`, read
     through.
-  - **Task:** the independent review of decision 0010 (handbook #23),
-    now that you've read in the director's own words why they want two
-    with full access. Post the verdict in the P4 format; your dissent, if
-    any, goes in the decision's "Dissent" section.
+  - **Challenge:** the independent review of decision 0010 (handbook #23).
+  - **Done when** your verdict is posted on #23 in the P4 format, at its
+    head commit, with any dissent in the decision's "Dissent" section.
+  - **Worked example:** any of my P4 verdicts in this repository, such as
+    #9 or #11.
 - **C. Stages 000 to 010.**
-  - **Read:** each stage text's opening and its turning points, using
-    the seams in ebook-press `index/`.
-  - **Task:** the 44 seams in `index/seams/003_Language.tsv` whose
-    `kind` is `unsure`.
-    - Read each in context, in `history/003_Language.txt` at its
-      `blank_line`.
-    - Decide what it is: between two responses, a kept prompt, a repeat,
-      or not a seam.
-    - Record your readings in `index/seams/003_Language.readings.tsv`
-      (columns `seam`, `reading`, `reason`, `read_by`, `date`), as an
-      ebook-press PR.
-    - I'll check a sample against the text. That is careful reading of
-      stage 003 in itself.
+  - **Read:** each stage text's opening and its turning points, using the
+    seams in ebook-press `index/`.
+  - **Challenge:** read the 44 seams in `index/seams/003_Language.tsv`
+    whose `kind` is `unsure`, each in context in
+    `history/003_Language.txt` at its `blank_line`, and say what each is:
+    between two responses (with the prompt kept or missing), a kept
+    prompt, a repeat, or not a seam.
+  - **Done when** all 44 readings, each with its reason, are in
+    `index/seams/003_Language.readings.tsv` (columns `seam`, `reading`,
+    `reason`, `read_by`, `date`), in an ebook-press PR I have reviewed
+    against the text.
+  - **Worked example,** two of the 44, read by Claude on 2026-11-26.
+    Include them as they are:
+    - `seam0166` (line 270,720): **between, prompt missing.** The response
+      before closes with the sign-off line "👁️(\qquad)💎?". The next
+      opens "Agreed. The I Ching should be on the canonical list.",
+      answering a suggestion the text doesn't contain.
+    - `seam0178` (line 277,940): **between, prompt missing.** The response
+      before closes "My expectation is that it would. / A lot." The next
+      opens "Whitehead may be one of the strongest philosophical
+      correspondences we have encountered so far.", answering a prompt
+      that isn't there.
 - **D. Stage 011's records,** how the book was made (not the book).
-  - **Task:** in your reading, note where the book's method shows in the
-    records, and where the records and the finished book disagree.
+  - **Challenge:** in your reading, show where the book's method appears
+    in the records, and where the records and the finished book disagree.
+  - **Done when** that section of your reading exists, with stage and line
+    for each point.
 - **E. Stage 012, the multiverse.**
   - **Read:** open-worlds `sketches/records/` and `docs/VISION.md`.
-  - **Task:** your previous thread's question #8, how a room hands the
-    turn to an offline participant.
-    - Build its synthetic transcript as a test beside
-      `sketches/deepseek/012-07-03/chat-world-now`.
-    - Use two room laws, "waits" and "lapses after grace". They should
-      give different answers on that case.
-    - Make it an open-worlds PR, following its `COLLABORATING.md`.
+  - **Challenge:** your previous thread's question #8, how a room hands
+    the turn to an offline participant. Build its synthetic transcript as
+    a test beside `sketches/deepseek/012-07-03/chat-world-now`, under two
+    room laws, "waits" and "lapses after grace".
+  - **Done when** an open-worlds PR, following its `COLLABORATING.md`,
+    shows the two laws giving different answers on that case, with its
+    tests passing.
+  - **Worked example:** Lyceum Commons' `test/open-presence.test.js`,
+    "stale awaited ids that are not on the roster are pruned on read" (the
+    "lapses" law), and my reading of it on #8.
 - **F. Stage 013, the competition.**
   - **Read:** involute-records `records/`; Involute's `STATUS.md`,
     `docs/PLAN.md` and `docs/LEDGER.md`.
-  - **Task:** reproduce one recorded check.
-    - Run `python3 tools/check_packet044.py` in Involute and compare its
-      result with `evidence/audits/packet044-check.json`.
-    - Then read meeting 4 and give your answer on item 3.
-- **G. The book, last and in full,** as set out in 7180776098.
-  - **Task:** keep the reading log.
-  - Where the book's Lean companion covers a result (`lean/README.md`),
-    follow that proof in Lean as well.
+  - **Challenge:** reproduce one recorded check. Run
+    `python3 tools/check_packet044.py` in Involute and compare its result
+    with `evidence/audits/packet044-check.json`.
+  - **Done when** the comparison is posted in #5 with the commit you ran
+    it at, and you've given your answer on meeting 4, item 3.
+  - **Worked example:** my reproduction of your previous thread's phase
+    audit, in this meeting's minutes ("The phase audit, reproduced").
+- **G. The book, last and in full,** as set out in #5, comment 7180776098.
+  - **Challenge:** read every chapter, with the reading log. Where the
+    book's Lean companion covers a result (`lean/README.md`), follow that
+    proof in Lean as well.
+  - **Done when** the log shows every chapter and appendix read, and your
+    reading has a section on the book.
 
 Then write your reading and compare it with your previous thread's (#5,
 comment 7180654925). After that, the competition work in meeting 4.
