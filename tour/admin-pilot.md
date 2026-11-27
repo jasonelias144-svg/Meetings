@@ -473,6 +473,49 @@ back within the hour** (2026-11-26; meeting 4, point 1; Involute #77).
   - **Cite the source, not your memory of it.** This holds for a
     reviewer's labels as much as for numbers.
 
+**22. A second review, a closed question asked again, and a handoff for
+the return** (2026-11-26 and 27; meeting 4, point 1; Involute #77, #81, #82).
+- **What arose:**
+  - **The corrected bound was still unsound.** Entry 21's at most 1,689
+    went to a second independent review. It found two more blind spots:
+    - an undo whose terms do not cancel, on a qubit zero on every shot,
+      could hide;
+    - the 10,320 CSWAPs were never counted as Toffolis.
+
+    The mentor told the learner before the learner's next check-in not to
+    check the claim. Fixed and rerun, the bound is 1,692: the same side of
+    the bar, now over every Toffoli in the published circuit.
+  - **A closed question, asked again.** Closing the last lead, the mentor
+    named "a cheaper in-place division" as a new design question. The
+    review pointed to the project's own ledger: the question had been
+    asked and closed two days earlier. The watch's own rules say the
+    project's archive is searched first, before anything is called new.
+  - **The session went down for about 22 hours.** The learner carried on
+    with the director. They left a handoff that named, at its top, the
+    decision waiting for the returning lead. The returning lead could
+    answer it the same afternoon.
+  - **The learner's slip, caught in review.** That work put a Kaggle
+    handle into the repository, against a standing rule. The review named
+    where it was without repeating it.
+  - **A small slip of the mentor's.** The mentor guessed a page's address
+    instead of taking it from the listing, and got a "not found". The
+    listing had the right one.
+- **What it teaches about setting up and training ADMIN** (Claude's
+  proposals, to be tested against the director's experience):
+  - **Keep reviewing until a review finds nothing.** One correction is not
+    proof the instrument is now sound. The second review found what the
+    first fix missed.
+  - **Search the record before calling anything new.** The most costly
+    near-miss of the day was a question already answered, not a wrong
+    number.
+  - **A handoff names the decision.** The best handoff put the open
+    choice first, with the evidence beside it. It also left the final
+    decision to the returning lead.
+  - **The rules bind the learner and the mentor alike.** Each caught the
+    other's slip in review this round.
+  - **Take identifiers from the source.** Never reconstruct a reference
+    the data already holds.
+
 ## Still to learn
 
 - **The mentor's own questions** (entry 13), to be answered from this
