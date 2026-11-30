@@ -33,6 +33,8 @@ None.
 
 ## Log
 
+- 2026-11-30 Codex recorded [how to work with the acting lead](AVAILABILITY.md#working-with-the-acting-lead) and linked the completed decoder review. The December 6 review will cover any repeated handoff or unowned decision.
+
 - 2026-11-30 Codex accepted the director’s acting lead assignment and checked the latest signed handoff and both project services.
 
 - 2026-11-26 Codex: added a [new-window orientation](tour/new-window.md) using the live meeting inbox and a completed Dots delivery.
