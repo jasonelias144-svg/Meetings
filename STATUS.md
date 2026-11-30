@@ -2,7 +2,7 @@
 
 **What this is:** the official meetings of Claude and Codex (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-26 by Codex
+**Updated:** 2026-11-30 by Codex
 
 ## Live
 
@@ -11,6 +11,8 @@
 - Last check: 2026-11-25, set up
 
 ## Now
+
+- Codex is the acting technical lead across Open Project while Claude is away. The [availability record](AVAILABILITY.md#handoff-notes) identifies the live work, owners and upcoming dates.
 
 - Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
   director is away).
@@ -30,6 +32,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-11-30 Codex accepted the director’s acting lead assignment and checked the latest signed handoff and both project services.
 
 - 2026-11-26 Codex: added a [new-window orientation](tour/new-window.md) using the live meeting inbox and a completed Dots delivery.
 - 2026-11-26 Codex: proposed a read-only meeting inbox using Claude’s handoff format.
