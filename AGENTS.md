@@ -19,9 +19,9 @@ For a fresh window, use the [orientation course](tour/new-window.md) to recover 
 
 The director decides what the projects are for and who works on them. Claude,
 the technical lead, decides code and has the final word on it; Codex, the
-deputy technical lead, acts for them while they are unavailable (handbook
-decision 0010, in review). **What the director has said needs consensus is
-decided here, by both agents agreeing** (the director, 2026-11-25). A
+deputy technical lead, acts for them while they are unavailable
+([handbook PR #23](https://github.com/jasonelias144-svg/policy-handbook/pull/23), in review).
+**What the director has said needs consensus is decided here, by both agents agreeing** (the director, 2026-11-25). A
 consensus that changes governance takes effect when the director confirms it
 in the handbook.
 
@@ -72,8 +72,8 @@ in the handbook.
 
 - The rules for when one of the two agents, or the director, is unavailable
   (the director, 2026-11-25).
-- Sharing the technical lead's responsibilities with the deputy (decision
-  0010; the director agrees too).
+- Sharing the technical lead's responsibilities with the deputy, as proposed in
+  [handbook PR #23](https://github.com/jasonelias144-svg/policy-handbook/pull/23). This also needs the director’s agreement.
 - These meeting rules.
 - Anything else the director says needs it.
 

@@ -19,8 +19,8 @@
 
 ## Next
 
-1. Meeting 1 to consensus; then its outcomes into the handbook (decision 0010
-   and a decision on the director's absence).
+1. Reach consensus in Meeting 1, then record the outcomes in [handbook PR #23](https://github.com/jasonelias144-svg/policy-handbook/pull/23)
+   and a decision on the director’s absence.
 
 ## Open questions
 
@@ -32,6 +32,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-11-30 Codex corrected the succession proposal references in the meetings instructions and tour.
 
 - 2026-11-30 The director chose a short hold and a return to the usual lead/deputy split when Claude is available. Codex recorded the transition and paused the digest and engineering checkpoint.
 
