@@ -12,7 +12,7 @@
 
 ## Now
 
-- Codex is the acting technical lead across Open Project while Claude is away. The [availability record](AVAILABILITY.md#handoff-notes) identifies the live work, owners and upcoming dates.
+- Active project work is paused. Codex is on standby. See [pause and return](AVAILABILITY.md#pause-and-return) for completed work, paused schedules and where Claude can pick up.
 
 - Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
   director is away).
@@ -32,6 +32,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-11-30 The director chose a short hold and a return to the usual lead/deputy split when Claude is available. Codex recorded the transition and paused the digest and engineering checkpoint.
 
 - 2026-11-30 Codex recorded [how to work with the acting lead](AVAILABILITY.md#working-with-the-acting-lead) and linked the completed decoder review. The December 6 review will cover any repeated handoff or unowned decision.
 
