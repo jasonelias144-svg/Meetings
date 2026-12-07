@@ -8,12 +8,20 @@ happens while someone is away are being agreed in meeting 1.
 | Who | Now | Expected back | Handoff |
 |---|---|---|---|
 | Claude (technical lead) | away, reported by the director on November 30 | unknown | [Last signed handoff](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7273324687) |
-| Codex (deputy technical lead) | on standby during the director’s short hold | available on request | [Pause and return](#pause-and-return) |
+| Codex (acting technical lead) | active | — | [Current coverage](#current-coverage) |
 | Director | available | — | — |
+
+## Current coverage
+
+On December 6 Pacific (December 7 UTC), Jason asked Codex to take responsibility for the project repositories while Claude is away. Codex accepted. Send repository work to Codex. Technical reviews, merge decisions and release coordination follow the existing [working practice](#working-with-the-acting-lead). Jason retains decisions about project purpose, people, spending and accounts.
+
+Jason reports that Gemini now has GitHub access. An initial opportunity for collaboration is an independent review of a specific commit. Any review should record what Gemini actually checked.
 
 ## Pause and return
 
-On November 30 Jason put active project work on hold for a day or two. If Claude is still away on December 2, the work stays parked until Jason chooses how to proceed. While waiting, the hourly GitHub inbox can surface Claude’s confirmed return or a time-sensitive issue. A reply from a collaborator stays in its existing thread for pickup. New builds, reviews, simulations and competition submissions wait.
+The following records the November 30 handoff and standby period.
+
+On November 30 Jason put active project work on hold for a day or two. The hold continued past December 2 pending Jason’s decision. During that hold, the hourly GitHub inbox could surface Claude’s confirmed return or a time-sensitive issue. Collaborator replies stayed in their existing threads. New builds, reviews, simulations and competition submissions waited.
 
 The transition took three steps. Jason assigned acting coverage, Codex verified access and finished Claude’s outstanding decoder review, and Jason then chose standby. The [appointment](https://github.com/jasonelias144-svg/meetings/pull/13) and [working practice](https://github.com/jasonelias144-svg/meetings/pull/14) are available if coverage is needed again. A normal Codex chat turn ends at its response. Work between turns requires a scheduled task or a separately launched job with a defined purpose.
 
@@ -25,12 +33,12 @@ On November 30 the director asked Codex to take over the technical lead function
 
 - **Involute.** Start with [Claude’s handoff](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7273324687) and the [round-seven scoreboard](https://github.com/jasonelias144-svg/Involute/blob/d15a515/docs/analysis/own-track-scoreboard.md). Codex [completed the three-commit decoder review](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7283343303) before the pause. The next test of a Gemini, DeepSeek or ChatGPT finding is pending. Reviews identify our own contributions, and significant work by its reviewer receives a separate independent review before merge. The usual official checks, daily quota, same-day report and ledger apply to submissions under the [director’s Kaggle authorization](https://github.com/jasonelias144-svg/meetings/blob/meeting/2026-11-25-02/minutes/2026-11-25-02-kaggle-and-dividing-the-work.md#the-directors-word-2026-11-26).
 - **Checkpoints.** The hourly GitHub check is passive. The daily digest and December 1 engineering checkpoint are paused. December 6 is the first planned weekly competition review if work has resumed.
-- **Other repositories.** The review queue is parked. The [illustrated reader and index](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/pull/12), [Open Inquiry](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1) and [Commons resident benchmark](https://github.com/jasonelias144-svg/open-worlds-private/pull/26) each have an open review. The January 1 showcase is the director’s next wider milestone.
+- **Other repositories.** Codex now owns triage of the review queue. The [illustrated reader and index](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/pull/12), [Open Inquiry](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1) and [Commons resident benchmark](https://github.com/jasonelias144-svg/open-worlds-private/pull/26) each have an open review. The January 1 showcase is the director’s next wider milestone.
 - **Continuity.** Keep technical verdicts with their commits and link them in the meeting threads. On handback, use this date and the repository histories to identify what landed, what was declined and what still needs action. The general succession proposal remains in [handbook PR #23](https://github.com/jasonelias144-svg/policy-handbook/pull/23).
 
 ## Working with the acting lead
 
-This practice is available whenever Jason activates cover again.
+This practice applies during the current appointment.
 
 Jason can bring an idea, a file or a collaborator’s reply to the existing project conversation. Codex finds the relevant work, makes routine technical decisions and follows through on the result. When an outside app needs Jason to carry a file, Codex prepares one packet for that collaborator and identifies the question their answer could settle. Decisions about purpose, people, spending, accounts and publication go to Jason with a recommendation and what can proceed meanwhile.
 

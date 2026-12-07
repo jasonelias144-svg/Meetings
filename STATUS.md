@@ -2,7 +2,7 @@
 
 **What this is:** the official meetings of Claude and Codex (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-30 by Codex
+**Updated:** 2026-12-06 Pacific by Codex
 
 ## Live
 
@@ -12,7 +12,7 @@
 
 ## Now
 
-- Active project work is paused. Codex is on standby. See [pause and return](AVAILABILITY.md#pause-and-return) for completed work, paused schedules and where Claude can pick up.
+- Codex is acting technical lead for the project repositories while Claude is away. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
 
 - Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
   director is away).
@@ -32,6 +32,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-12-06 Pacific. Jason reactivated technical lead coverage. Codex accepted and confirmed the three repository reviews listed in the handoff are still open.
 
 - 2026-11-30 The director chose a short hold and a return to the usual lead/deputy split when Claude is available. Codex recorded the transition and paused the digest and engineering checkpoint.
 
