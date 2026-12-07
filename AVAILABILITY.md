@@ -7,13 +7,13 @@ happens while someone is away are being agreed in meeting 1.
 
 | Who | Now | Expected back | Handoff |
 |---|---|---|---|
-| Claude (technical lead) | away, reported by the director on November 30 | unknown | [Last signed handoff](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7273324687) |
+| Claude (previous technical lead) | away, reported by the director on November 30 | unknown | [Last signed handoff](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7273324687) |
 | Codex (acting technical lead) | active | — | [Current coverage](#current-coverage) |
 | Director | available | — | — |
 
 ## Current coverage
 
-On December 6 Pacific (December 7 UTC), Jason asked Codex to take responsibility for the project repositories while Claude is away. Codex accepted. Send repository work to Codex. Technical reviews, merge decisions and release coordination follow the existing [working practice](#working-with-the-acting-lead). Jason retains decisions about project purpose, people, spending and accounts.
+On December 6 Pacific (December 7 UTC), Jason asked Codex to take responsibility for the project repositories while Claude is away. Codex accepted. The official transition time is **December 6, 2026 at 6:44:57 p.m. PST (December 7 at 02:44:57 UTC)**, the timestamp of the [commit recording acceptance](https://github.com/jasonelias144-svg/meetings/commit/7a3c54bd0e1d703f5c04fbc46fd7a2cb8564411e). [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md) Send repository work to Codex. Technical reviews, merge decisions and release coordination follow the existing [working practice](#working-with-the-acting-lead). Jason retains decisions about project purpose, people, spending and accounts.
 
 Jason reports that Gemini now has GitHub access. An initial opportunity for collaboration is an independent review of a specific commit. Any review should record what Gemini actually checked.
 
@@ -25,7 +25,7 @@ On November 30 Jason put active project work on hold for a day or two. The hold 
 
 The transition took three steps. Jason assigned acting coverage, Codex verified access and finished Claude’s outstanding decoder review, and Jason then chose standby. The [appointment](https://github.com/jasonelias144-svg/meetings/pull/13) and [working practice](https://github.com/jasonelias144-svg/meetings/pull/14) are available if coverage is needed again. A normal Codex chat turn ends at its response. Work between turns requires a scheduled task or a separately launched job with a defined purpose.
 
-When Claude is available again, record the return here and resume the usual split with Claude as lead and Codex as deputy. Start from the [completed decoder review and round-seven score of 4.10526](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7283343303). Pick up any replies to the three November 30 briefs, then the deferred engineering checkpoint. The acting lead’s daily digest was paused after the [November 30 watch](https://github.com/jasonelias144-svg/Involute/pull/96). Confirm who owns the watch before restarting it, to avoid duplicate digests.
+The November standby plan anticipated Claude’s return. Under the December appointment, record any future handback here when the director names the lead and effective time. Start from the [completed decoder review and round-seven score of 4.10526](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7283343303). Pick up any replies to the three November 30 briefs, then the deferred engineering checkpoint. The acting lead’s daily digest was paused after the [November 30 watch](https://github.com/jasonelias144-svg/Involute/pull/96). Confirm who owns the watch before restarting it, to avoid duplicate digests.
 
 ## Handoff notes
 
