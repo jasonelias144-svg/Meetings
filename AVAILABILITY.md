@@ -17,6 +17,15 @@ On December 6 Pacific (December 7 UTC), Jason asked Codex to take responsibility
 
 Jason reports that Gemini now has GitHub access. An initial opportunity for collaboration is an independent review of a specific commit. Any review should record what Gemini actually checked.
 
+### Repository updates
+
+- **Governance and public profile** — [policy-handbook #27](https://github.com/jasonelias144-svg/policy-handbook/pull/27), [meetings #17](https://github.com/jasonelias144-svg/meetings/pull/17), [jasonelias144-svg #4](https://github.com/jasonelias144-svg/jasonelias144-svg/pull/4).
+- **Open Worlds and Commons** — [open-worlds #162](https://github.com/jasonelias144-svg/open-worlds/pull/162), [Lyceum-Commons #71](https://github.com/jasonelias144-svg/Lyceum-Commons/pull/71), [Lyceum-Local #5](https://github.com/jasonelias144-svg/Lyceum-Local/pull/5), [lyceum-commons-mobile #11](https://github.com/jasonelias144-svg/lyceum-commons-mobile/pull/11).
+- **Research and engineering** — [Involute #98](https://github.com/jasonelias144-svg/Involute/pull/98), [involute-records #19](https://github.com/jasonelias144-svg/involute-records/pull/19), [TriNet #13](https://github.com/jasonelias144-svg/TriNet/pull/13), [Open-Experiment #5](https://github.com/jasonelias144-svg/Open-Experiment/pull/5), [SAIR-Lean-Kernel-Challenge #13](https://github.com/jasonelias144-svg/SAIR-Lean-Kernel-Challenge/pull/13).
+- **Writing and project history** — [ebook-press #22](https://github.com/jasonelias144-svg/ebook-press/pull/22), [a-mathematical-theory-of-opposites #13](https://github.com/jasonelias144-svg/a-mathematical-theory-of-opposites/pull/13), [Living-Pattern-Institute #4](https://github.com/jasonelias144-svg/Living-Pattern-Institute/pull/4), [Open-Inquiry #2](https://github.com/jasonelias144-svg/Open-Inquiry/pull/2).
+
+Open Inquiry’s update targets its foundation draft. The private Open Worlds archive had no current lead assignment, and NeuroMod contained no files. The older [roster proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/22) and [lead/deputy proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) predate this appointment. Read them against decision 0011 before reviving either.
+
 ## Pause and return
 
 The following records the November 30 handoff and standby period.
