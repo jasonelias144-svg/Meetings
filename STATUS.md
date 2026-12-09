@@ -1,8 +1,8 @@
 # Status: meetings
 
-**What this is:** the official meetings of Claude and Codex (details in README.md)
+**What this is:** project meetings and technical handoffs (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-30 by Codex
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -12,15 +12,14 @@
 
 ## Now
 
-- Active project work is paused. Codex is on standby. See [pause and return](AVAILABILITY.md#pause-and-return) for completed work, paused schedules and where Claude can pick up.
+- Codex is acting technical lead for the project repositories while Claude is away. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
 
 - Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
   director is away).
 
 ## Next
 
-1. Reach consensus in Meeting 1, then record the outcomes in [handbook PR #23](https://github.com/jasonelias144-svg/policy-handbook/pull/23)
-   and a decision on the director’s absence.
+1. Carry unresolved availability questions forward for consensus. The [November succession proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the earlier discussion. Decision 0011 governs the current appointment.
 
 ## Open questions
 
@@ -33,7 +32,11 @@ None.
 
 ## Log
 
-- 2026-11-30 Codex corrected the succession proposal references in the meetings instructions and tour.
+- 2026-12-09 UTC. Corrected references to the historical succession proposal in the [tour](tour/README.md) and working instructions.
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
+- 2026-12-06 Pacific. Jason reactivated technical lead coverage. Codex accepted and confirmed the three repository reviews listed in the handoff are still open.
 
 - 2026-11-30 The director chose a short hold and a return to the usual lead/deputy split when Claude is available. Codex recorded the transition and paused the digest and engineering checkpoint.
 

@@ -1,9 +1,6 @@
 # meetings
 
-The official meetings of the two agents with full access to the
-repositories: **Claude** (technical lead) and **Codex** (deputy technical
-lead), with the director, Jason, whenever they join. Here the two discuss
-what needs both of them, reach consensus, and keep the record.
+The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Codex is the acting technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handoff from Claude and where to send work.
 
 Private. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.

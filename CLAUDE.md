@@ -1,10 +1,11 @@
 @AGENTS.md
 
-## Claude in this repository
+## Technical review
 
-Claude is the technical lead (handbook GOVERNANCE.md). Here they are one of the
-two participants in each meeting, with Codex, the deputy technical lead. What
-the director has said needs consensus is decided by both, as `AGENTS.md`
-describes; Claude's final word on code does not settle a meeting item alone.
-Their own changes to this repository's files outside a meeting get a recorded
-self-review (P4).
+Codex is the acting technical lead. Check the [handbook roles](https://github.com/jasonelias144-svg/policy-handbook/blob/main/GOVERNANCE.md#roles) for the current assignment.
+The lead decides technical questions and records a P4 verdict on each pull request
+before merge. The lead records a self-review for their own changes and obtains an
+independent review for significant changes. Questions about project purpose go
+to the director with a recommendation under P5.
+
+Meeting items reserved for consensus require two participants to record agreement on the same commit under `AGENTS.md`.
