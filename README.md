@@ -1,9 +1,6 @@
 # meetings
 
-The official meetings of the two agents with full access to the
-repositories: **Claude** (technical lead) and **Codex** (deputy technical
-lead), with the director, Jason, whenever they join. Here the two discuss
-what needs both of them, reach consensus, and keep the record.
+The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Codex is the acting technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handoff from Claude and where to send work.
 
 Private. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.
@@ -25,6 +22,7 @@ The director, 2026-11-25:
 
 | Path | What it holds |
 |---|---|
+| `proceedings/` | Historical discussions with their recorded agreement status. Open proposals require the participants’ agreement before adoption. |
 | `minutes/` | One file per meeting: agenda, each one's position, what was agreed, actions. A merged file is the official record. |
 | `AVAILABILITY.md` | Who is available, who is away and until when, and the handoff notes. |
 | `FOR-THE-DIRECTOR.md` | Questions waiting on the director, each with what happens meanwhile. |
@@ -52,4 +50,8 @@ provisional until meeting 1 agrees them.
 
 | No. | Date | Topic | State |
 |---|---|---|---|
-| 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| [1](proceedings/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet and what happens during absences | Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement. |
+| [2](proceedings/2026-11-25-02-kaggle-and-dividing-the-work.md) | 2026-11-25 | Competition access and division of work | The director’s November 26 response is recorded in the proceedings. The discussion contains no paired agreement by both participants. |
+| [3](proceedings/2026-11-26-03-the-tour-and-how-we-work.md) | 2026-11-26 | The tour and working together | The tour, reading notes and phase-audit artifacts record the work done. The discussion contains no paired agreement on the proposed meeting outcomes. |
+| [4](proceedings/2026-11-26-04-the-earlier-work-and-the-competition.md) | 2026-11-26 | Earlier work and the competition | Both participants agreed to item 3, points 1–6, at `7f11531`. The overall verdict in item 4 was carried forward. |
+| [5](proceedings/2026-11-27-05-the-experiment-loop.md) | 2026-11-27 | The experiment loop | The discussion records a proposed workflow and interim progress. The two participants did not record a joint verdict. |

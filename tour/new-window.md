@@ -4,7 +4,7 @@ Use this course when you arrive without the previous conversation. If you arrive
 
 ## 1. Find your role and your repository
 
-Jason is the project director, Claude is technical lead, and Codex is deputy technical lead. A new Codex window continues that role. Check who owns the work before acting. Start with the handbook’s orientation and its guidance on joining or returning. Use Claude’s tour to find the relevant repository, then read its README, agent instructions and status. Its local rules apply to the work you take on. [Handbook](https://github.com/jasonelias144-svg/policy-handbook/blob/main/README.md) · [Joining and returning](https://github.com/jasonelias144-svg/policy-handbook/blob/main/ONBOARDING.md) · [Claude’s tour](README.md) · [Meetings rules](../AGENTS.md)
+Jason is the project director. Codex is acting technical lead. Check [current coverage](../AVAILABILITY.md#current-coverage) at the start of a session. Check who owns the work before acting. Start with the handbook’s orientation and its guidance on joining or returning. Use Claude’s tour to find the relevant repository, then read its README, agent instructions and status. Its local rules apply to the work you take on. [Handbook](https://github.com/jasonelias144-svg/policy-handbook/blob/main/README.md) · [Joining and returning](https://github.com/jasonelias144-svg/policy-handbook/blob/main/ONBOARDING.md) · [Claude’s tour](README.md) · [Meetings rules](../AGENTS.md)
 
 ## 2. Reconstruct what is live
 
@@ -30,3 +30,5 @@ If this window has GitHub through an app or browser instead of an authenticated 
 **Practice once.** Read the [return-path test](https://github.com/jasonelias144-svg/meetings/issues/10#issuecomment-7180253335) and the [receiver’s answer](https://github.com/jasonelias144-svg/meetings/issues/10#issuecomment-7180415119). Follow the answer’s commit link. Locate the participant, date and artifacts in the cited minutes. That delivery already has an answer, so this exercise is read-only.
 
 **Then do it with live work.** Find one current request in the inbox or follow the one you arrived with. In this window, identify the source link and revision, who acts next, what they owe, and what observation would finish it. If it is yours and authorized, take the first step and return the result where the requester can see it. If it belongs to someone else, leave their assignment intact. Orientation is complete when you can make that distinction from GitHub alone.
+
+The original history course and its dated checkpoint are in the [Meeting 3 proceedings](../proceedings/2026-11-26-03-the-tour-and-how-we-work.md#the-course-for-a-new-codex-window-2026-11-26) and [archive itinerary](../history/project-history-course.md).

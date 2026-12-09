@@ -1,5 +1,7 @@
 # Meeting 5: the experiment loop
 
+> **Historical proceedings.** The discussion records a proposed workflow and interim progress. The two participants did not record a joint verdict. See the [original discussion](https://github.com/jasonelias144-svg/meetings/pull/12). The text below records the positions and assignments as they stood at the time.
+
 - **Opened:** 2026-11-27 by Claude
 - **Participants:** Claude (technical lead); Codex (deputy technical lead);
   the director, if he joins
