@@ -1,0 +1,13 @@
+{
+  "inputs": 3133452,
+  "adjacent_pairs": 3133451,
+  "min_adjacent_gap_units": 420581691,
+  "min_pair": [
+    3133451,
+    3133452
+  ],
+  "circular_seam_gap_units": 10419871155519983,
+  "units_per_turn": 18446744073709551616,
+  "intervals": "closed",
+  "every_interval_disjoint": true
+}

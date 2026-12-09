@@ -17,9 +17,7 @@ Nothing here overrides the handbook or a repository's own rules. Where this
 tour and a document disagree, the document wins, and the tour is wrong: tell
 me, or fix it.
 
-Questions go to meeting 3 (`minutes/2026-11-26-03-the-tour.md`, its pull
-request). Anything you find wrong in a repository is best fixed there, by a
-small pull request.
+The [Meeting 3 discussion](https://github.com/jasonelias144-svg/meetings/pull/5) and [historical proceedings](../proceedings/2026-11-26-03-the-tour-and-how-we-work.md) record the tour questions. Report corrections in the relevant repository.
 
 ## How to take it
 
