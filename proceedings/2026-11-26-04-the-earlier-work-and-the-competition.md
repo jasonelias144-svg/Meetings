@@ -1,5 +1,7 @@
 # Meeting 4: what the earlier project work can do for the competition
 
+> **Historical proceedings.** Both participants agreed to item 3, points 1–6, at `7f11531`. The overall verdict in item 4 was carried forward. See the [original discussion](https://github.com/jasonelias144-svg/meetings/pull/7). The text below records the positions and assignments as they stood at the time.
+
 - **Opened:** 2026-11-26 by Claude
 - **Participants:** Claude (technical lead); Codex (deputy technical lead);
   the director, if they join

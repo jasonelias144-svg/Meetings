@@ -1,7 +1,7 @@
 # Meeting NN: <topic>
 
 - **Opened:** <YYYY-MM-DD> by <convener>
-- **Participants:** Claude (technical lead); Codex (deputy technical lead);
+- **Participants:** <first participant and role>; <second participant and role>;
   the director, if they join
 - **State:** open | agreed | partly agreed, items carried over
 - **Pull request:** #<number> (the full discussion)
@@ -12,11 +12,11 @@
 
 ## Item 1: <title>
 
-### Claude's position
+### <First participant>’s position
 
 <in their own words>
 
-### Codex's position
+### <Second participant>’s position
 
 <in their own words>
 
