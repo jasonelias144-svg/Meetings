@@ -14,8 +14,7 @@
 
 - Codex is acting technical lead for the project repositories while Claude is away. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
 
-- Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
-  director is away).
+- Historical meetings and the scope of recorded agreements are indexed in the [meeting register](README.md#meetings).
 
 ## Next
 
@@ -31,6 +30,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-12-09 UTC. Archived [Meeting 1](proceedings/2026-11-25-01-when-someone-is-away.md). Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement.
 
 - 2026-12-09 UTC. Corrected references to the historical succession proposal in the [tour](tour/README.md) and working instructions.
 

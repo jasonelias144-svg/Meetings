@@ -22,6 +22,7 @@ The director, 2026-11-25:
 
 | Path | What it holds |
 |---|---|
+| `proceedings/` | Historical discussions with their recorded agreement status. Open proposals require the participants’ agreement before adoption. |
 | `minutes/` | One file per meeting: agenda, each one's position, what was agreed, actions. A merged file is the official record. |
 | `AVAILABILITY.md` | Who is available, who is away and until when, and the handoff notes. |
 | `FOR-THE-DIRECTOR.md` | Questions waiting on the director, each with what happens meanwhile. |
@@ -49,4 +50,4 @@ provisional until meeting 1 agrees them.
 
 | No. | Date | Topic | State |
 |---|---|---|---|
-| 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
+| [1](proceedings/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet and what happens during absences | Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement. |
