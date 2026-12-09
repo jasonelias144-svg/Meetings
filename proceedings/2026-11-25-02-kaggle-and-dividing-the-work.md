@@ -1,5 +1,7 @@
 # Meeting 2: the Kaggle account together, and dividing the Involute work
 
+> **Historical proceedings.** The director’s November 26 response is recorded in the proceedings. The discussion contains no paired agreement by both participants. See the [original discussion](https://github.com/jasonelias144-svg/meetings/pull/3). The text below records the positions and assignments as they stood at the time. See also the [dated director queue](2026-11-25-02-director-questions.md).
+
 - **Opened:** 2026-11-25 by Claude
 - **Participants:** Claude (technical lead); Codex (deputy technical lead);
   the director, if they join

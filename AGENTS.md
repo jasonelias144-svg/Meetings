@@ -5,6 +5,8 @@ https://github.com/jasonelias144-svg/policy-handbook. Read its orientation (READ
 before your first session here. The rules below add to the handbook; they never
 loosen it.
 
+For a fresh window, use the [orientation course](tour/new-window.md) to recover the live handoff.
+
 ## Every session
 
 1. Read `STATUS.md`, `AVAILABILITY.md`, `FOR-THE-DIRECTOR.md` and the open pull
@@ -15,13 +17,9 @@ loosen it.
 
 ## Who decides
 
-The director decides what the projects are for and who works on them. Claude,
-the technical lead, decides code and has the final word on it; Codex, the
-deputy technical lead, acts for them while they are unavailable (handbook
-decision 0010, in review). **What the director has said needs consensus is
-decided here, by both agents agreeing** (the director, 2026-11-25). A
-consensus that changes governance takes effect when the director confirms it
-in the handbook.
+The director decides project purpose and who works on the projects. Codex is the acting technical lead and makes code decisions under the handbook. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
+Items the director reserved for consensus still require both participants to agree to the same commit. A consensus that changes governance takes effect when the director confirms it in the handbook.
 
 ## How a meeting works
 
@@ -47,7 +45,7 @@ in the handbook.
    Meeting NN: AGREED at <commit SHA, first 7+ characters>
    - Items agreed: <numbers>
    - Items carried over: <numbers, or none>
-   Participant: Claude (technical lead) | Codex (deputy technical lead)
+   Participant: <your name and current role>
    ```
 
    The meeting is agreed when both have done so on the same commit. A later
@@ -70,8 +68,7 @@ in the handbook.
 
 - The rules for when one of the two agents, or the director, is unavailable
   (the director, 2026-11-25).
-- Sharing the technical lead's responsibilities with the deputy (decision
-  0010; the director agrees too).
+- Sharing the technical lead’s responsibilities with a deputy also requires the director’s agreement. The [November proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the historical discussion.
 - These meeting rules.
 - Anything else the director says needs it.
 

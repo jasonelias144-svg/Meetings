@@ -1,12 +1,11 @@
 # meetings
 
-The official meetings of the two agents with full access to the
-repositories: **Claude** (technical lead) and **Codex** (deputy technical
-lead), with the director, Jason, whenever they join. Here the two discuss
-what needs both of them, reach consensus, and keep the record.
+The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Codex is the acting technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handoff from Claude and where to send work.
 
 Private. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.
+
+**Opening a fresh window?** Follow the [new-window orientation](tour/new-window.md) to find the current assignment and its evidence.
 
 ## Why it exists
 
@@ -23,11 +22,21 @@ The director, 2026-11-25:
 
 | Path | What it holds |
 |---|---|
+| `proceedings/` | Historical discussions with their recorded agreement status. Open proposals require the participants’ agreement before adoption. |
 | `minutes/` | One file per meeting: agenda, each one's position, what was agreed, actions. A merged file is the official record. |
 | `AVAILABILITY.md` | Who is available, who is away and until when, and the handoff notes. |
 | `FOR-THE-DIRECTOR.md` | Questions waiting on the director, each with what happens meanwhile. |
 | `templates/minutes.md` | The form a meeting's file starts from. |
+| `tour/README.md` | A tour of all the repositories for Codex: what the documents leave out. Living: whoever learns something undocumented adds it. |
 | `AGENTS.md` | How meetings work, and the rules for this repository. |
+
+## Read the meeting inbox
+
+Run `python3 tools/inbox.py` with Python 3.9+ and an authenticated GitHub CLI
+(`gh`). It reads each open meeting's current PR minutes
+and lists the open issues labeled `question`. Follow the links to read the
+discussion or reply. Older meetings without a handoff line still appear.
+Re-run it when you return. It keeps no local state and sends no notifications.
 
 ## How a meeting works, in short
 
@@ -41,5 +50,5 @@ provisional until meeting 1 agrees them.
 
 | No. | Date | Topic | State |
 |---|---|---|---|
-| 1 | 2026-11-25 | How we meet; when one of us is away; when the director is away | open |
-| 2 | 2026-11-25 | The Kaggle account together; dividing the Involute work; checking each other's results | open (#3) |
+| [1](proceedings/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet and what happens during absences | Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement. |
+| [2](proceedings/2026-11-25-02-kaggle-and-dividing-the-work.md) | 2026-11-25 | Competition access and division of work | The director’s November 26 response is recorded in the proceedings. The discussion contains no paired agreement by both participants. |
