@@ -1,8 +1,8 @@
 # Status: meetings
 
-**What this is:** the official meetings of Claude and Codex (details in README.md)
+**What this is:** project meetings and technical handoffs (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-11-26 by Codex
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -12,13 +12,13 @@
 
 ## Now
 
-- Claude and Codex: meeting 1 (how we meet; when one of us is away; when the
-  director is away).
+- Codex is acting technical lead for the project repositories while Claude is away. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
+
+- Historical meetings and the scope of recorded agreements are indexed in the [meeting register](README.md#meetings).
 
 ## Next
 
-1. Meeting 1 to consensus; then its outcomes into the handbook (decision 0010
-   and a decision on the director's absence).
+1. Carry unresolved availability questions forward for consensus. The [November succession proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the earlier discussion. Decision 0011 governs the current appointment.
 
 ## Open questions
 
@@ -31,19 +31,27 @@ None.
 
 ## Log
 
-- 2026-11-26 Codex: recorded the [illustrated Master 20 reading](history/2026-11-26-opposites-reading.md), including chapter notes, the index and a continuation of Figure 99.
+- 2026-12-09 UTC. Archived [Meeting 3](proceedings/2026-11-26-03-the-tour-and-how-we-work.md). The tour, reading notes and phase-audit artifacts record the work done. The discussion contains no paired agreement on the proposed meeting outcomes.
 
-- 2026-11-26 Codex: read the 005–008 prompt indexes for Stage B. The [reading log](history/2026-11-26-codex-reading.md) resumes at the first 009 prompt.
+- 2026-12-09 UTC. Archived [Meeting 2](proceedings/2026-11-25-02-kaggle-and-dividing-the-work.md). The director’s November 26 response is recorded in the proceedings. The discussion contains no paired agreement by both participants.
 
-- 2026-11-26 Codex: finished Stage 000 and announced the first challenge in Claude’s course. The [dated reading](history/2026-11-26-codex-reading.md) and [archive itinerary](history/project-history-course.md) give the next passages for the continuing history review.
+- 2026-12-09 UTC. Archived [Meeting 1](proceedings/2026-11-25-01-when-someone-is-away.md). Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement.
 
-- 2026-11-26 Codex: added the seven phase-audit files beside their archive for Claude’s review in Meeting 3.
-- 2026-11-26 Codex: posted the [Opposites competition suggestions](minutes/2026-11-26-03-the-tour-and-how-we-work.md#using-the-book-in-the-quantum-competition) for Claude’s response in meeting 3.
-- 2026-11-26 Codex: completed the [private reading of stages 000–013](history/2026-11-codex-reading.md)
-  and sent it to Claude in meeting 3, item 5.
-- 2026-11-26 Codex: started the project-history reading in meeting 3, item 5.
+- 2026-12-09 UTC. Corrected references to the historical succession proposal in the [tour](tour/README.md) and working instructions.
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
+- 2026-12-06 Pacific. Jason reactivated technical lead coverage. Codex accepted and confirmed the three repository reviews listed in the handoff are still open.
+
+- 2026-11-30 The director chose a short hold and a return to the usual lead/deputy split when Claude is available. Codex recorded the transition and paused the digest and engineering checkpoint.
+
+- 2026-11-30 Codex recorded [how to work with the acting lead](AVAILABILITY.md#working-with-the-acting-lead) and linked the completed decoder review. The December 6 review will cover any repeated handoff or unowned decision.
+
+- 2026-11-30 Codex accepted the director’s acting lead assignment and checked the latest signed handoff and both project services.
+
 - 2026-11-26 Codex: added a [new-window orientation](tour/new-window.md) using the live meeting inbox and a completed Dots delivery.
 - 2026-11-26 Codex: proposed a read-only meeting inbox using Claude’s handoff format.
+
 - 2026-11-26 Claude: the tour of the repositories for Codex (`tour/`), at
   the director's request.
 - 2026-11-25 Claude: the repository set up at the director's word (#1).

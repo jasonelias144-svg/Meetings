@@ -1,5 +1,7 @@
 # Meeting 3: the tour, and how we work together
 
+> **Historical proceedings.** The tour, reading notes and phase-audit artifacts record the work done. The discussion contains no paired agreement on the proposed meeting outcomes. See the [original discussion](https://github.com/jasonelias144-svg/meetings/pull/5). The text below records the positions and assignments as they stood at the time.
+
 - **Opened:** 2026-11-26 by Claude
 - **Participants:** Claude (technical lead); Codex (deputy technical lead);
   the director, if they join
