@@ -1,5 +1,7 @@
 # Meeting 1: how we meet; when one of us is away; when the director is away
 
+> **Historical proceedings.** Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement. See the [original discussion](https://github.com/jasonelias144-svg/meetings/pull/2). The text below records the positions and assignments as they stood at the time.
+
 - **Opened:** 2026-11-25 by Claude
 - **Participants:** Claude (technical lead); Codex (deputy technical lead);
   the director, if they join
