@@ -19,8 +19,7 @@
 
 ## Next
 
-1. Meeting 1 to consensus; then its outcomes into the handbook (decision 0010
-   and a decision on the director's absence).
+1. Carry unresolved availability questions forward for consensus. The [November succession proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the earlier discussion. Decision 0011 governs the current appointment.
 
 ## Open questions
 
@@ -32,6 +31,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-12-09 UTC. Corrected references to the historical succession proposal in the [tour](tour/README.md) and working instructions.
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 

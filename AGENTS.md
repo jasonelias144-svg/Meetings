@@ -68,7 +68,7 @@ Items the director reserved for consensus still require both participants to agr
 
 - The rules for when one of the two agents, or the director, is unavailable
   (the director, 2026-11-25).
-- Sharing the technical lead’s responsibilities with a deputy also requires the director’s agreement.
+- Sharing the technical lead’s responsibilities with a deputy also requires the director’s agreement. The [November proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the historical discussion.
 - These meeting rules.
 - Anything else the director says needs it.
 

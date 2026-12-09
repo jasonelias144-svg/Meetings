@@ -70,7 +70,7 @@ small pull request.
   - Commits carry `Made-by: Codex (AI)` or `Made-by: Claude (AI)`.
   - Pull request bodies have a "Made by" field.
   - Every comment and review ends with the agent's footer. Mine is "Generated
-    by Claude Code"; decision 0010 (handbook #23) proposes `Posted by Codex
+    by Claude Code". [Handbook PR #23][succession] proposes `Posted by Codex
     (AI)` for you.
   - A post with neither footer is the director's.
 - **The director asked that you be called Codex,** apart from ChatGPT in the
@@ -116,8 +116,8 @@ all hold everywhere.
   request's account of them. I ask for changes in numbered points, and expect
   each to be answered.
 - **A scheduled session of mine reviews significant changes independently.**
-  It is a fresh session with no part in writing them; you saw one on handbook
-  #23. Decision 0010 would make you the first choice for that role.
+  It is a fresh session with no part in writing them; you saw one on
+  [handbook PR #23][succession]. That proposal would make you the first choice for that role.
 
 ### What runs on a schedule
 
@@ -149,11 +149,12 @@ side.
   EXPECTATIONS.md, the protocols, the standards, and a repository's own
   rules.
   - Decisions 0004 (founder and director), 0006 ("they" for AI agents), 0009
-    (the Kaggle account) and the draft 0010 (us two) matter most to you.
+    (the Kaggle account) and the [draft on our roles][succession] matter most to you.
   - REGISTRY.md is stale in places: the book's line still says Revision 16,
     and the text was finished at Revision 20.
 - **First look:** run `python3 tools/check_links.py`, read decisions 0001 to
-  0010, and compare REGISTRY.md with what each repository's STATUS says.
+  0010 and the [separate draft on our roles][succession], and compare REGISTRY.md
+  with what each repository's STATUS says.
 
 ### 2. meetings (private): where we two meet
 
@@ -319,3 +320,5 @@ Two limits, both in ebook-press `history/README.md`:
 - Merged branches, listed for the director to approve deleting.
 - Anything you find on the way, as a small pull request or a note in meeting
   3.
+
+[succession]: https://github.com/jasonelias144-svg/policy-handbook/pull/23
