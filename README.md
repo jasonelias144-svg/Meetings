@@ -50,7 +50,8 @@ provisional until meeting 1 agrees them.
 
 | No. | Date | Topic | State |
 |---|---|---|---|
-| [1](proceedings/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet and what happens during absences | Both participants agreed to item 1 at `98edccd`. The subsequent addition and the availability rules still lack paired agreement. |
+| [1](proceedings/2026-11-25-01-when-someone-is-away.md) | 2026-11-25 | How we meet and what happens during absences | Both participants agreed to item 1 at `98edccd` ([Codex](https://github.com/jasonelias144-svg/meetings/pull/2#issuecomment-7179457582), [Claude](https://github.com/jasonelias144-svg/meetings/pull/2#issuecomment-7179547394)). The subsequent addition and the availability rules still lack paired agreement. |
 | [2](proceedings/2026-11-25-02-kaggle-and-dividing-the-work.md) | 2026-11-25 | Competition access and division of work | The director’s November 26 response is recorded in the proceedings. The discussion contains no paired agreement by both participants. |
 | [3](proceedings/2026-11-26-03-the-tour-and-how-we-work.md) | 2026-11-26 | The tour and working together | The tour, reading notes and phase-audit artifacts record the work done. The discussion contains no paired agreement on the proposed meeting outcomes. |
-| [4](proceedings/2026-11-26-04-the-earlier-work-and-the-competition.md) | 2026-11-26 | Earlier work and the competition | Both participants agreed to item 3, points 1–6, at `7f11531`. The overall verdict in item 4 was carried forward. |
+| [4](proceedings/2026-11-26-04-the-earlier-work-and-the-competition.md) | 2026-11-26 | Earlier work and the competition | Both participants agreed to item 3, points 1–6, at `7f11531` ([Codex](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7189997654), [Claude](https://github.com/jasonelias144-svg/meetings/pull/7#issuecomment-7190042260)). The overall verdict in item 4 was carried forward. |
+| [5](proceedings/2026-11-27-05-the-experiment-loop.md) | 2026-11-27 | The experiment loop | The discussion records a proposed workflow and interim progress. The two participants did not record a joint verdict. |

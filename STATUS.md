@@ -31,6 +31,8 @@ None.
 
 ## Log
 
+- 2026-12-09 UTC. Archived [Meeting 5](proceedings/2026-11-27-05-the-experiment-loop.md). The discussion records a proposed workflow and interim progress. The two participants did not record a joint verdict.
+
 - 2026-12-09 UTC. Archived [Meeting 4](proceedings/2026-11-26-04-the-earlier-work-and-the-competition.md). Both participants agreed to item 3, points 1–6, at `7f11531`. The overall verdict in item 4 was carried forward.
 
 - 2026-12-09 UTC. Archived [Meeting 3](proceedings/2026-11-26-03-the-tour-and-how-we-work.md). The tour, reading notes and phase-audit artifacts record the work done. The discussion contains no paired agreement on the proposed meeting outcomes.
