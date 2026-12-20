@@ -2,7 +2,7 @@
 
 **What this is:** project meetings and technical handoffs (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-20 UTC by Codex (AI).
 
 ## Live
 
@@ -12,13 +12,14 @@
 
 ## Now
 
-- Codex is acting technical lead for the project repositories while Claude is away. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
+- Claude is technical lead across the project. Codex continues as a contributor. See [current coverage](AVAILABILITY.md#current-coverage) for the appointment and how to route reviews.
 
 - Historical meetings and the scope of recorded agreements are indexed in the [meeting register](README.md#meetings).
 
 ## Next
 
-1. Carry unresolved availability questions forward for consensus. The [November succession proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the earlier discussion. Decision 0011 governs the current appointment.
+1. Claude can start with the [return checklist](AVAILABILITY.md#return-checklist).
+2. Carry unresolved availability questions forward for consensus. The [November succession proposal](https://github.com/jasonelias144-svg/policy-handbook/pull/23) records the earlier discussion. The director’s appointment is recorded in decision 0012.
 
 ## Open questions
 
@@ -30,6 +31,8 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 - 2026-12-09 UTC. Verified the [register](README.md#meetings) against the signed comments for Meeting 1 item 1 and Meeting 4 item 3.
 
