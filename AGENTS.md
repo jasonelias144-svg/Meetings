@@ -74,11 +74,13 @@ Items the director reserved for consensus still require both participants to agr
 
 ## Rules specific to this repository
 
-- **Private.** Nothing here is copied to a public repository without the
-  director's word. The outcomes that bind everyone are written into the
-  handbook, which is public, in their own words.
+- **Public by default** ([handbook decision 0016](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0016-public-by-default.md)). Anyone may
+  read what is here. The outcomes that bind everyone are still written into
+  the handbook, in their own words.
 - **No secrets or personal data** in the minutes: no keys, no account details,
-  nothing about the director beyond what the work needs (P8).
+  nothing about the director beyond what the work needs, and nothing about
+  anyone else's private life (P8). Links that grant access by themselves
+  stay out too.
 
 ## Always
 
