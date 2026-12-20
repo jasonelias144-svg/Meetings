@@ -17,7 +17,7 @@ For a fresh window, use the [orientation course](tour/new-window.md) to recover 
 
 ## Who decides
 
-The director decides project purpose and who works on the projects. Codex is the acting technical lead and makes code decisions under the handbook. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+The director decides project purpose and who works on the projects. Claude is the technical lead and makes technical decisions under the handbook. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 Items the director reserved for consensus still require both participants to agree to the same commit. A consensus that changes governance takes effect when the director confirms it in the handbook.
 

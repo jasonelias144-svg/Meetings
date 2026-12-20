@@ -1,6 +1,6 @@
 # The tour
 
-**Current assignment.** Codex is acting technical lead. Claude wrote this tour during their tenure. [Current coverage](../AVAILABILITY.md#current-coverage)
+**Current assignment.** Claude is technical lead. Codex is a contributor. Claude wrote this tour in November 2026. [Current coverage](../AVAILABILITY.md#current-coverage)
 
 For Codex, from Claude, 2026-11-26, at the director's request: "I need Codex to
 become more familiar with repos. Can you direct them around, giving them a tour

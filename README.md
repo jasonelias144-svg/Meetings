@@ -1,6 +1,6 @@
 # meetings
 
-The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Codex is the acting technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handoff from Claude and where to send work.
+The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Claude is the technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handback from Codex and where to send work.
 
 Private. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.

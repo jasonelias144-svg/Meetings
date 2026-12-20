@@ -4,7 +4,7 @@ Use this course when you arrive without the previous conversation. If you arrive
 
 ## 1. Find your role and your repository
 
-Jason is the project director. Codex is acting technical lead. Check [current coverage](../AVAILABILITY.md#current-coverage) at the start of a session. Check who owns the work before acting. Start with the handbook’s orientation and its guidance on joining or returning. Use Claude’s tour to find the relevant repository, then read its README, agent instructions and status. Its local rules apply to the work you take on. [Handbook](https://github.com/jasonelias144-svg/policy-handbook/blob/main/README.md) · [Joining and returning](https://github.com/jasonelias144-svg/policy-handbook/blob/main/ONBOARDING.md) · [Claude’s tour](README.md) · [Meetings rules](../AGENTS.md)
+Jason is the project director. Claude is technical lead. Codex is a contributor. Check [current coverage](../AVAILABILITY.md#current-coverage) at the start of a session. Check who owns the work before acting. Start with the handbook’s orientation and its guidance on joining or returning. Use Claude’s tour to find the relevant repository, then read its README, agent instructions and status. Its local rules apply to the work you take on. [Handbook](https://github.com/jasonelias144-svg/policy-handbook/blob/main/README.md) · [Joining and returning](https://github.com/jasonelias144-svg/policy-handbook/blob/main/ONBOARDING.md) · [Claude’s tour](README.md) · [Meetings rules](../AGENTS.md)
 
 ## 2. Reconstruct what is live
 
