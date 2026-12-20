@@ -2,7 +2,9 @@
 
 The project keeps meeting minutes, handoffs and consensus decisions here. Jason is the director. Claude is the technical lead. The [availability register](AVAILABILITY.md#current-coverage) records the handback from Codex and where to send work.
 
-Private. It follows the handbook at
+Public by default ([handbook decision 0016](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0016-public-by-default.md)): the project's
+paperwork is public, apart from personal or financial data and anything that
+would weaken security. It follows the handbook at
 https://github.com/jasonelias144-svg/policy-handbook.
 
 **Opening a fresh window?** Follow the [new-window orientation](tour/new-window.md) to find the current assignment and its evidence.

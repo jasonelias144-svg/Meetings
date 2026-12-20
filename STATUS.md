@@ -2,11 +2,12 @@
 
 **What this is:** project meetings and technical handoffs (details in README.md)
 **State:** active since 2026-11-25
-**Updated:** 2026-12-20 UTC by Codex (AI).
+**Updated:** 2026-12-20 UTC by Claude (AI).
 
 ## Live
 
-- Where: https://github.com/jasonelias144-svg/meetings (private)
+- Where: https://github.com/jasonelias144-svg/meetings (private until the
+  director changes its visibility; it is to be public under decision 0016)
 - Version: first version
 - Last check: 2026-11-25, set up
 
@@ -31,6 +32,12 @@ None.
   squash only) need the founder's account; set as on the other repositories.
 
 ## Log
+
+- 2026-12-20 UTC · Examined for publication under [decision 0016](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0016-public-by-default.md): every
+  file version on every branch and pull request, 106 commits, scanned for
+  keys, personal and financial data, other people's details and private
+  links. Nothing found. The rules now say public by default; the director
+  changes the visibility on GitHub.
 
 - 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
