@@ -33,6 +33,8 @@ None.
 
 ## Log
 
+- 2026-12-24 UTC · Three links in [AVAILABILITY.md](AVAILABILITY.md) to Open Inquiry pull requests #1, #2 and #7, written before that repository was renamed Open-Inquiry-Private on 2026-12-20, now use its current name; under the old name they led to the public repository's own #1, #2 and #7 (OP-48).
+
 - 2026-12-20 UTC · Examined for publication under [decision 0016](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0016-public-by-default.md): every
   file version on every branch and pull request, 106 commits, scanned for
   keys, personal and financial data, other people's details and private
